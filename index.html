@@ -5,205 +5,406 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Royal Cart — Beds, Mattresses, Wardrobes &amp; Sofas | Free UK Delivery, Cash on Delivery</title>
 <meta name="description" content="Royal Cart UK furniture store. Beds from £110, bed + mattress deals from £145, mattresses, wardrobes and sofas. Free home delivery, cash on delivery — check your furniture before you pay. Order on WhatsApp +44 7310 300599.">
-<meta name="theme-color" content="#0B1F4A">
+<meta name="theme-color" content="#23272e">
 <meta property="og:title" content="Royal Cart — UK Beds, Mattresses, Wardrobes & Sofas">
-<meta property="og:description" content="Free home delivery. Cash on delivery — check before you pay. Double bed + mattress £175, King luxury £230, Ottoman double £300.">
+<meta property="og:description" content="Free home delivery. Cash on delivery — check before you pay. Double bed + mattress £175, King Gio Panel £230, Ottoman double £350.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/bed10.webp">
-<link rel="icon" href="assets/bed10.webp">
+<meta property="og:image" content="RCIMG0">
+<link rel="icon" href="RCIMG0">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Royal Cart","description":"UK furniture store: beds, mattresses, wardrobes and sofas with free home delivery and cash on delivery.","telephone":"+44 7310 300599","areaServed":"GB"}
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Marcellus&display=swap" rel="stylesheet">
 <style>
+/* Royal Cart — Grey Silver Premium. Light grey, silver, charcoal and white. */
 :root{
   color-scheme:light;
-  --navy:#0B1F4A; --navy2:#12295e; --gold:#C9A227; --gold2:#a9861d;
-  --ink:#17203a; --muted:#5b657d; --line:#e3e7f0; --bg:#ffffff; --soft:#f5f7fb;
-  --wa:#C9A227; --wa-dark:#a9861d; --radius:16px;
-  --shadow:0 10px 30px rgba(11,31,74,.10);
+  --bg:#f4f5f7; --surface:#ffffff; --surface-2:#eceef1; --surface-3:#dde1e7;
+  --ink:#23272e; --muted:#5d6672; --line:#d8dde4;
+  --primary:#2b3038; --primary-2:#454d59; --on-primary:#ffffff;
+  --accent:#98a2af; --accent-2:#7e8a99; --on-accent:#1f242c; --accent-soft:#e8ebef; --accent-ink:#47525f;
+  --silver-1:#eef1f5; --silver-2:#ccd3dd; --silver-3:#a7b0bc;
+  --header-bg:rgba(255,255,255,.96); --announce-bg:#22262d; --announce-ink:#f2f4f7;
+  --order-bg:#262b33; --order-ink:#ffffff; --order-sub:#c6ced9;
+  --footer-bg:#1d2127; --footer-ink:#c3cad4;
+  --radius:14px; --radius-sm:10px;
+  --shadow:0 18px 44px rgba(35,40,50,.16); --shadow-sm:0 3px 14px rgba(35,40,50,.08);
+  --serif:"Marcellus",Georgia,"Times New Roman",serif;
+  --sans:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.55;-webkit-text-size-adjust:100%;transition:background .3s,color .3s}
 img{max-width:100%;display:block}
-a{color:var(--navy)}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--navy);line-height:1.15;margin:0}
-.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
-.trustbar{background:var(--navy);color:#fff;text-align:center;font-size:.86rem;font-weight:600;padding:9px 14px}
-.trustbar b{color:var(--gold)}
-header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
-.header-in{display:flex;align-items:center;gap:14px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
-.logo .crown{width:42px;height:42px;border-radius:12px;background:var(--navy);display:grid;place-items:center;flex:none}
-.logo .name{font-family:Georgia,serif;font-size:1.55rem;font-weight:700;color:var(--navy);line-height:1}
-.logo .tag{font-size:.72rem;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;margin-top:3px;display:block}
-.searchbox{flex:1 1 260px;display:flex;border:2px solid var(--navy);border-radius:999px;overflow:hidden;min-height:46px}
-.searchbox input{flex:1;border:0;padding:0 16px;font-size:1rem;min-width:0;outline:none}
-.searchbox button{background:var(--navy);color:#fff;border:0;padding:0 20px;font-weight:700;cursor:pointer;font-size:.95rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:12px 20px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:.98rem;min-height:46px}
-.btn-wa{background:var(--wa);color:#1c1602;border-color:var(--gold2)}.btn-wa:hover{background:var(--wa-dark);color:#fff}
-.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--navy2)}
-.btn-gold{background:var(--gold);color:#1c1602}
-.btn-outline{background:#fff;color:var(--navy);border-color:var(--navy)}
+a{color:var(--primary)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--ink);line-height:1.14;margin:0;letter-spacing:.01em}
+.wrap{max-width:1220px;margin:0 auto;padding:0 20px}
+::selection{background:var(--accent);color:var(--on-accent)}
+
+/* announcement */
+.announce{background:var(--announce-bg);color:var(--announce-ink);text-align:center;font-size:.84rem;font-weight:600;letter-spacing:.02em;padding:9px 14px}
+.announce b{color:#d7dee8}
+
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:var(--header-bg);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:18px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;flex:none}
+.logo .crown{width:46px;height:46px;border-radius:13px;background:var(--primary);display:grid;place-items:center}
+.logo .name{font-family:var(--serif);font-size:1.72rem;color:var(--ink);line-height:1;display:block}
+.logo .tag{font-size:.68rem;color:var(--muted);letter-spacing:.24em;text-transform:uppercase;margin-top:4px;display:block;font-weight:700}
+.searchbox{flex:1 1 280px;display:flex;border:1.5px solid var(--line);background:var(--surface);border-radius:999px;overflow:hidden;min-height:50px;transition:border-color .2s,box-shadow .2s}
+.searchbox:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.searchbox input{flex:1;border:0;padding:0 18px;font:inherit;font-size:.98rem;min-width:0;outline:none;background:transparent;color:var(--ink)}
+.searchbox input::placeholder{color:var(--muted)}
+.searchbox button{background:var(--primary);color:var(--on-primary);border:0;padding:0 24px;font:inherit;font-weight:800;cursor:pointer;font-size:.94rem}
+.searchbox button:hover{background:var(--primary-2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:12px 22px;font:inherit;font-weight:800;
+  text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-size:.96rem;min-height:48px;transition:background .2s,border-color .2s,transform .15s}
+.btn:active{transform:translateY(1px)}
+.btn-wa{background:var(--accent);color:var(--on-accent)}.btn-wa:hover{background:var(--accent-2);color:var(--on-accent)}
+.btn-primary{background:var(--primary);color:var(--on-primary)}.btn-primary:hover{background:var(--primary-2)}
+.btn-silver{background:var(--accent);color:var(--on-accent)}
+.btn-outline{background:transparent;color:var(--ink);border-color:var(--line)}.btn-outline:hover{border-color:var(--accent)}
+.menu-btn{display:none;width:48px;height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);cursor:pointer;place-items:center;flex:none}
+.menu-btn svg{stroke:var(--ink)}
 nav.cats{border-top:1px solid var(--line)}
-nav.cats .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:none}
-nav.cats a{white-space:nowrap;text-decoration:none;color:var(--navy);font-weight:600;padding:9px 14px;border-radius:999px;font-size:.94rem}
-nav.cats a:hover{background:var(--soft)}
-nav.cats a.hot{color:var(--gold2)}
-.hero{background:linear-gradient(180deg,#f7f9fd,#fff);border-bottom:1px solid var(--line)}
-.hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center;padding-top:38px;padding-bottom:42px}
-.hero .kicker{color:var(--gold2);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;margin-bottom:12px}
-.hero h1{font-size:clamp(2rem,4.6vw,3.3rem)}
-.hero h1 .gold{color:var(--gold2)}
-.hero p.lead{font-size:1.12rem;color:var(--muted);margin:16px 0 20px;max-width:34rem}
-.deal-chips{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 24px}
-.deal-chips a{text-decoration:none;background:#fff;border:1.5px solid var(--gold);color:var(--navy);border-radius:999px;padding:9px 15px;font-weight:700;font-size:.93rem}
-.deal-chips a b{color:var(--gold2)}
-.hero-cta{display:flex;flex-wrap:wrap;gap:11px}
-.hero-note{margin-top:16px;color:var(--muted);font-size:.92rem}
+nav.cats .wrap{display:flex;gap:2px;flex-wrap:wrap;padding-top:4px;padding-bottom:4px}
+nav.cats a{white-space:nowrap;text-decoration:none;color:var(--ink);font-weight:700;padding:11px 15px;border-radius:999px;font-size:.93rem}
+nav.cats a:hover{background:var(--surface-2)}
+nav.cats a.hot{color:var(--accent-ink)}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--surface-2),var(--bg));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center;padding-top:52px;padding-bottom:56px}
+.eyebrow{display:flex;align-items:center;gap:12px;color:var(--accent-ink);font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:.74rem;margin-bottom:18px}
+.eyebrow::before{content:"";width:36px;height:2px;background:var(--accent)}
+.hero h1{font-size:clamp(2.35rem,5vw,3.9rem)}
+.hero h1 em{font-style:normal;color:var(--accent-ink)}
+.hero p.lead{font-size:1.13rem;color:var(--muted);margin:20px 0 24px;max-width:33rem}
+.deal-chips{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 28px}
+.deal-chips a{text-decoration:none;background:var(--surface);border:1.5px solid var(--line);color:var(--ink);border-radius:999px;padding:10px 16px;font-weight:700;font-size:.92rem}
+.deal-chips a:hover{border-color:var(--accent)}
+.deal-chips a b{color:var(--accent-ink)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-cta .btn{padding:15px 28px;font-size:1rem}
+.hero-note{margin-top:20px;color:var(--muted);font-size:.92rem;display:flex;gap:9px;align-items:center}
+.hero-note svg{flex:none}
 .hero-img{position:relative}
-.hero-img img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3.1;object-fit:cover;width:100%}
-.hero-badge{position:absolute;left:16px;bottom:16px;background:var(--navy);color:#fff;border-radius:14px;padding:12px 16px;box-shadow:var(--shadow)}
-.hero-badge .big{font-family:Georgia,serif;font-size:1.5rem;color:var(--gold);line-height:1}
-.hero-badge .small{font-size:.82rem;opacity:.92;margin-top:3px}
-.trustrow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:26px 0 4px}
-.trustrow .t{background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
-.trustrow .t .ic{font-size:1.35rem;margin-bottom:6px}
-.trustrow .t b{color:var(--navy);display:block}
-.trustrow .t span{color:var(--muted);font-size:.9rem}
-section{padding:44px 0 8px}
-.sec-head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
-.sec-head h2{font-size:clamp(1.6rem,3.4vw,2.2rem)}
-.sec-head p{color:var(--muted);margin:6px 0 0;max-width:40rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:18px}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(11,31,74,.05)}
-.card .ph{position:relative;cursor:zoom-in}
+.hero-img>img{border-radius:calc(var(--radius) + 8px);box-shadow:var(--shadow);aspect-ratio:4/3.15;object-fit:cover;width:100%}
+.hero-card{position:absolute;left:18px;bottom:18px;background:var(--surface);color:var(--ink);border-radius:var(--radius);
+  padding:16px 20px;box-shadow:var(--shadow);display:flex;align-items:center;gap:16px;max-width:calc(100% - 36px)}
+.hero-card .big{font-family:var(--serif);font-size:2.1rem;line-height:1;color:var(--ink)}
+.hero-card .small{font-size:.85rem;color:var(--muted);line-height:1.45}
+.hero-card .small b{color:var(--ink)}
+.hero-flag{position:absolute;top:18px;left:18px;background:var(--accent);color:var(--on-accent);font-weight:800;font-size:.78rem;
+  letter-spacing:.08em;text-transform:uppercase;padding:8px 14px;border-radius:999px}
+
+/* trust strip */
+.trustrow{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--surface);margin-top:34px;overflow:hidden}
+.trustrow .t{display:flex;gap:14px;padding:20px;align-items:flex-start}
+.trustrow .t+.t{border-left:1px solid var(--line)}
+.trustrow .ic{width:44px;height:44px;flex:none;border-radius:50%;background:var(--accent-soft);display:grid;place-items:center}
+.trustrow .ic svg{stroke:var(--accent-ink)}
+.trustrow b{color:var(--ink);display:block;font-size:.98rem}
+.trustrow span{color:var(--muted);font-size:.88rem}
+
+/* category tiles */
+.cat-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cat-tile{position:relative;border-radius:var(--radius);overflow:hidden;text-decoration:none;display:block;box-shadow:var(--shadow-sm)}
+.cat-tile img{width:100%;aspect-ratio:4/3.4;object-fit:cover;transition:transform .45s ease}
+.cat-tile:hover img{transform:scale(1.05)}
+.cat-tile .cap{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 16px;color:#fff;
+  background:linear-gradient(180deg,transparent,rgba(24,28,34,.86))}
+.cat-tile .cap b{font-family:var(--serif);font-weight:400;font-size:1.45rem;display:block;line-height:1.1}
+.cat-tile .cap span{font-size:.88rem;color:#e8e2d2}
+.cat-tile .cap span b{display:inline;font-family:var(--sans);font-size:.88rem;font-weight:800;color:#dde3eb}
+
+/* sections */
+section{padding:56px 0 6px}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:26px}
+.sec-head .eyebrow{margin-bottom:10px}
+.sec-head h2{font-size:clamp(1.85rem,3.6vw,2.6rem)}
+.sec-head p{color:var(--muted);margin:10px 0 0;max-width:42rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:20px}
+
+/* product cards */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--accent)}
+.card .ph{position:relative;cursor:zoom-in;background:var(--surface-2)}
 .card .ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.card .tag{position:absolute;top:12px;left:12px;background:var(--gold);color:#1c1602;font-weight:800;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
-.card .tag.navy{background:var(--navy);color:#fff}
-.card .body{padding:16px;display:flex;flex-direction:column;gap:9px;flex:1}
-.card h3{font-size:1.13rem;font-family:inherit;font-weight:800}
+.card .tag{position:absolute;top:13px;left:13px;background:var(--accent);color:var(--on-accent);font-weight:800;font-size:.72rem;
+  letter-spacing:.09em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.card .tag.alt{background:var(--primary);color:var(--on-primary)}
+.card .body{padding:19px;display:flex;flex-direction:column;gap:11px;flex:1}
+.card h3{font-size:1.22rem}
 .card .desc{color:var(--muted);font-size:.9rem;margin:0}
-.card label{font-size:.8rem;font-weight:700;color:var(--navy)}
-.card select,.field select,.field input,.field textarea{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font-size:.96rem;background:#fff;color:var(--ink);min-height:45px}
-.card select:focus,.field select:focus,.field input:focus{outline:2px solid var(--gold);border-color:var(--gold)}
-.toggle{display:grid;grid-template-columns:1fr 1fr;border:1.5px solid var(--line);border-radius:10px;overflow:hidden}
-.toggle button{padding:10px 6px;border:0;background:#fff;font-weight:700;color:var(--muted);cursor:pointer;font-size:.88rem;min-height:44px}
-.toggle button.on{background:var(--navy);color:#fff}
-.price{margin-top:auto;padding-top:4px}
-.price .now{font-family:Georgia,serif;font-size:1.85rem;font-weight:700;color:var(--navy);line-height:1}
-.price .sub{color:var(--muted);font-size:.86rem;margin-top:4px}
-.price .exact{display:inline-block;background:#fdf6dd;border:1px solid var(--gold);color:#6d5606;font-weight:700;font-size:.76rem;border-radius:999px;padding:2px 9px;margin-left:8px;vertical-align:middle}
-.card .actions{display:grid;grid-template-columns:1fr auto;gap:9px;margin-top:10px}
-.card .actions .btn{padding:11px 14px}
-.sizes{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
-.sizebtn{background:#fff;border:2px solid var(--line);border-radius:var(--radius);padding:18px 10px;text-align:center;cursor:pointer;font:inherit;min-height:44px}
-.sizebtn:hover{border-color:var(--gold)}
-.sizebtn.on{border-color:var(--navy);background:var(--soft)}
-.sizebtn .ft{font-family:Georgia,serif;font-size:1.5rem;font-weight:700;color:var(--navy)}
-.sizebtn .nm{font-weight:700;color:var(--muted);font-size:.9rem}
-.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:8px}
+.card label{font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+.card select,.field select,.field input,.field textarea{width:100%;padding:12px 13px;border:1.5px solid var(--line);border-radius:var(--radius-sm);
+  font:inherit;font-size:.96rem;background:var(--surface);color:var(--ink);min-height:48px}
+.card select:focus,.field select:focus,.field input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.card select:disabled{opacity:.75}
+.toggle{display:grid;grid-template-columns:1fr 1fr;border:1.5px solid var(--line);border-radius:var(--radius-sm);overflow:hidden}
+.toggle button{padding:11px 6px;border:0;background:var(--surface);font:inherit;font-weight:700;color:var(--muted);cursor:pointer;font-size:.88rem;min-height:46px}
+.toggle button.on{background:var(--primary);color:var(--on-primary)}
+.price{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line)}
+.price .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.price .now{font-family:var(--serif);font-size:2.05rem;color:var(--ink);line-height:1}
+.price .sub{color:var(--muted);font-size:.86rem;margin-top:6px}
+.price .exact{display:inline-block;background:var(--accent-soft);border:1px solid var(--accent);color:var(--accent-ink);
+  font-weight:800;font-size:.72rem;letter-spacing:.04em;border-radius:999px;padding:3px 10px}
+.deliv{display:flex;align-items:center;gap:8px;font-size:.85rem;font-weight:700;color:var(--muted)}
+.deliv svg{stroke:var(--accent-ink);flex:none}
+.card .actions{display:grid;grid-template-columns:1fr auto;gap:9px;margin-top:4px}
+.card .actions .btn{padding:12px 16px}
+
+/* sizes */
+.sizes{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.sizebtn{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius);padding:24px 10px 20px;text-align:center;
+  cursor:pointer;font:inherit;color:var(--ink);transition:border-color .2s,transform .15s}
+.sizebtn:hover{border-color:var(--accent);transform:translateY(-2px)}
+.sizebtn.on{border-color:var(--primary);background:var(--surface-2);box-shadow:inset 0 0 0 1.5px var(--primary)}
+.sizebtn .ft{font-family:var(--serif);font-size:1.9rem;color:var(--ink);line-height:1}
+.sizebtn .nm{font-weight:700;color:var(--muted);font-size:.9rem;margin-top:6px}
+.sizebtn .from{font-size:.82rem;color:var(--accent-ink);font-weight:800;margin-top:8px}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px}
 .filters .tabs{display:flex;flex-wrap:wrap;gap:7px}
-.filters .tab{border:2px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font-weight:700;color:var(--navy);cursor:pointer;min-height:42px;font-size:.93rem}
-.filters .tab.on{background:var(--navy);color:#fff;border-color:var(--navy)}
-.filters select{padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;font-size:.94rem;min-height:44px;background:#fff}
-.count{color:var(--muted);font-size:.92rem;margin:6px 0 16px}
-.exact-banner{display:none;background:#fdf6dd;border:1.5px solid var(--gold);border-radius:14px;padding:13px 16px;margin-bottom:16px;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.filters .tab{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:10px 18px;font:inherit;
+  font-weight:700;color:var(--ink);cursor:pointer;min-height:44px;font-size:.93rem}
+.filters .tab:hover{border-color:var(--accent)}
+.filters .tab.on{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
+.filters select{padding:11px 13px;border:1.5px solid var(--line);border-radius:var(--radius-sm);font:inherit;font-size:.94rem;
+  min-height:46px;background:var(--surface);color:var(--ink)}
+.count{color:var(--muted);font-size:.92rem;margin:8px 0 18px}
+.exact-banner{display:none;background:var(--accent-soft);border:1.5px solid var(--accent);border-radius:var(--radius);
+  padding:15px 18px;margin-bottom:18px;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--ink)}
 .exact-banner.show{display:flex}
-.exact-banner b{color:var(--navy)}
-.exact-banner button{background:var(--navy);color:#fff;border:0;border-radius:999px;padding:9px 16px;font-weight:700;cursor:pointer;min-height:40px}
-.empty{border:2px dashed var(--line);border-radius:var(--radius);padding:34px 20px;text-align:center;color:var(--muted)}
-.extras{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
-.extras span{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:.9rem;font-weight:600;color:var(--navy)}
-.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.exact-banner button{background:var(--primary);color:var(--on-primary);border:0;border-radius:999px;padding:10px 18px;
+  font:inherit;font-weight:800;cursor:pointer;min-height:42px}
+.empty{border:2px dashed var(--line);border-radius:var(--radius);padding:38px 22px;text-align:center;color:var(--muted)}
+.extras{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+.extras span{background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-size:.9rem;font-weight:600;color:var(--ink)}
+
+/* gallery / stock */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px}
 .gallery figure{margin:0;cursor:zoom-in}
-.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
-.gallery figcaption{font-size:.84rem;color:var(--muted);margin-top:6px;font-weight:600}
-.stock{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
-.stock img{width:100%;aspect-ratio:4/3.4;object-fit:cover;border-radius:14px;cursor:zoom-in}
-.fabrics{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
-.fabrics button{border:2px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font-weight:700;color:var(--navy);cursor:pointer;min-height:42px}
-.fabrics button.on{background:var(--gold);border-color:var(--gold);color:#1c1602}
-.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:11px}
-.swatch{border:2px solid var(--line);background:#fff;border-radius:14px;padding:8px;cursor:pointer;text-align:left;font:inherit}
-.swatch:hover{border-color:var(--gold)}
-.swatch.on{border-color:var(--navy);box-shadow:0 0 0 2px var(--gold)}
-.swatch .chip{height:52px;border-radius:9px;border:1px solid rgba(0,0,0,.08);display:block}
-.swatch .nm{font-size:.84rem;font-weight:700;color:var(--navy);margin-top:7px;display:block}
-.chosen{margin-top:16px;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-weight:600;color:var(--navy)}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-sm)}
+.gallery figcaption{font-size:.85rem;color:var(--muted);margin-top:7px;font-weight:600}
+.stock{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.stock img{width:100%;aspect-ratio:4/3.4;object-fit:cover;border-radius:var(--radius-sm);cursor:zoom-in}
+
+/* colours */
+.fabrics{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.fabrics button{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:10px 18px;font:inherit;
+  font-weight:700;color:var(--ink);cursor:pointer;min-height:44px}
+.fabrics button.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(106px,1fr));gap:11px}
+.swatch{border:1.5px solid var(--line);background:var(--surface);border-radius:var(--radius-sm);padding:8px;cursor:pointer;text-align:left;font:inherit}
+.swatch:hover{border-color:var(--accent)}
+.swatch.on{border-color:var(--primary);box-shadow:0 0 0 2px var(--accent)}
+.swatch .chip{height:54px;border-radius:8px;border:1px solid rgba(0,0,0,.1);display:block}
+.swatch .nm{font-size:.85rem;font-weight:700;color:var(--ink);margin-top:7px;display:block}
+.chosen{margin-top:18px;background:var(--surface-2);border:1px solid var(--line);border-radius:var(--radius-sm);padding:15px 18px;font-weight:700;color:var(--ink)}
+
+/* panels */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
-.panel{background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:24px}
-.panel h3{font-size:1.35rem;margin-bottom:10px}
+.panel{background:var(--surface-2);border:1px solid var(--line);border-radius:calc(var(--radius) + 4px);padding:28px}
+.panel h3{font-size:1.5rem;margin-bottom:12px}
 .panel p{color:var(--muted)}
-.areas{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
-.areas span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-weight:600;font-size:.9rem;color:var(--navy)}
+.panel p b{color:var(--ink)}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.areas span{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:600;font-size:.9rem;color:var(--ink)}
 .postcode{display:flex;gap:9px;flex-wrap:wrap}
-.postcode input{flex:1 1 180px;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;font-size:1rem;text-transform:uppercase;min-height:48px}
-.msg{margin-top:12px;font-weight:600;color:var(--navy);min-height:1.4em}
-details.faq{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px;background:#fff}
-details.faq summary{font-weight:800;color:var(--navy);cursor:pointer;font-size:1.02rem;padding:6px 0;min-height:36px}
+.postcode input{flex:1 1 180px;padding:13px 15px;border:1.5px solid var(--line);border-radius:var(--radius-sm);font:inherit;
+  font-size:1rem;text-transform:uppercase;min-height:50px;background:var(--surface);color:var(--ink)}
+.msg{margin-top:12px;font-weight:600;color:var(--ink);min-height:1.4em}
+.steps{list-style:none;margin:0;padding:0;counter-reset:step}
+.steps li{counter-increment:step;display:flex;gap:15px;padding:13px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.steps li:last-child{border-bottom:0}
+.steps li::before{content:counter(step);flex:none;width:34px;height:34px;border-radius:50%;background:var(--primary);
+  color:var(--on-primary);display:grid;place-items:center;font-weight:800;font-size:.92rem}
+.steps b{color:var(--ink)}
+
+/* faq */
+details.faq{border:1px solid var(--line);border-radius:var(--radius-sm);padding:18px 20px;margin-bottom:11px;background:var(--surface)}
+details.faq summary{font-weight:800;color:var(--ink);cursor:pointer;font-size:1.02rem;padding:6px 0;min-height:36px}
 details.faq p{color:var(--muted);margin:10px 0 2px}
-.orderwrap{background:var(--navy);border-radius:24px;padding:30px;color:#fff}
-.orderwrap h2{color:#fff}
-.orderwrap .sub{color:#c8d3ec;margin:8px 0 22px;max-width:42rem}
-form.order{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.field{display:flex;flex-direction:column;gap:6px}
+
+/* order */
+.orderwrap{background:var(--order-bg);border:1px solid var(--line);border-radius:calc(var(--radius) + 8px);padding:38px;color:var(--order-ink)}
+.orderwrap h2{color:var(--order-ink);font-size:clamp(1.9rem,3.6vw,2.6rem)}
+.orderwrap .sub{color:var(--order-sub);margin:12px 0 26px;max-width:44rem}
+form.order{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.field{display:flex;flex-direction:column;gap:7px}
 .field.full{grid-column:1/-1}
-.field label{font-weight:700;font-size:.88rem;color:#e8edf9}
-.field input,.field select{border-color:transparent}
+.field label{font-weight:700;font-size:.88rem;color:var(--order-ink)}
+.totalbar{grid-column:1/-1;background:rgba(127,127,127,.14);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:17px 19px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.totalbar .amt{font-family:var(--serif);font-size:2rem;color:#e6ecf4}
 .order-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:11px;margin-top:6px}
-.totalbar{grid-column:1/-1;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:14px 16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
-.totalbar .amt{font-family:Georgia,serif;font-size:1.7rem;color:var(--gold)}
-footer{margin-top:56px;background:#081633;color:#c8d3ec;padding:38px 0 120px}
-footer h3{color:#fff;font-size:1.3rem;margin-bottom:8px}
-footer a{color:var(--gold)}
-.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+
+/* footer */
+footer{margin-top:70px;background:var(--footer-bg);color:var(--footer-ink);padding:52px 0 130px}
+footer h3{color:#fff;font-size:1.45rem;margin-bottom:12px}
+footer a{color:#e2e8f0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
 footer ul{list-style:none;padding:0;margin:0}
-footer li{margin:7px 0}
-footer li a{color:#c8d3ec;text-decoration:none;padding:6px 0;display:inline-block;min-height:32px}
-.wa-float{position:fixed;right:16px;bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;background:var(--wa);color:#1c1602;text-decoration:none;font-weight:800;border-radius:999px;padding:14px 20px;box-shadow:0 12px 28px rgba(0,0,0,.25);display:flex;gap:8px;align-items:center;min-height:52px}
-.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:55;background:#fff;border-top:1px solid var(--line);padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));display:none;gap:10px}
+footer li{margin:8px 0}
+footer li a{color:var(--footer-ink);text-decoration:none;padding:5px 0;display:inline-block;min-height:30px}
+footer li a:hover{color:#ffffff}
+.foot-base{margin-top:38px;padding-top:22px;border-top:1px solid rgba(160,160,160,.25);font-size:.88rem;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+/* floating */
+.wa-float{position:fixed;right:16px;bottom:calc(24px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;
+  background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:800;border-radius:999px;padding:15px 22px;
+  box-shadow:0 14px 32px rgba(0,0,0,.28);display:flex;gap:9px;align-items:center;min-height:54px}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:55;background:var(--header-bg);backdrop-filter:blur(10px);
+  border-top:1px solid var(--line);padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));display:none;gap:10px}
 .stickybar .btn{flex:1}
-.lightbox{position:fixed;inset:0;background:rgba(5,12,30,.92);z-index:100;display:none;place-items:center;padding:20px}
+.lightbox{position:fixed;inset:0;background:rgba(20,23,28,.94);z-index:100;display:none;place-items:center;padding:20px}
 .lightbox.show{display:grid}
 .lightbox img{max-height:86vh;border-radius:16px}
-.lightbox button{position:absolute;top:18px;right:18px;background:#fff;border:0;width:46px;height:46px;border-radius:50%;font-size:1.3rem;cursor:pointer;font-weight:800}
-.toast{position:fixed;left:50%;transform:translateX(-50%) translateY(20px);bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:var(--navy);color:#fff;padding:13px 20px;border-radius:999px;font-weight:700;z-index:110;opacity:0;pointer-events:none;transition:.25s;max-width:92vw;text-align:center}
+.lightbox button{position:absolute;top:18px;right:18px;background:#fff;border:0;width:48px;height:48px;border-radius:50%;
+  font-size:1.35rem;cursor:pointer;font-weight:800;color:#111}
+.toast{position:fixed;left:50%;transform:translateX(-50%) translateY(20px);
+  bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:var(--primary);color:var(--on-primary);
+  padding:14px 22px;border-radius:999px;font-weight:700;z-index:110;opacity:0;pointer-events:none;transition:.25s;max-width:92vw;text-align:center;box-shadow:var(--shadow)}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+
+/* Grey Silver Premium refinements */
+.announce{letter-spacing:.04em}
+.logo .crown{background:linear-gradient(145deg,#3a414c,#20242b);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),var(--shadow-sm)}
+.hero{background:linear-gradient(160deg,#e9edf2 0%,#f7f8fa 52%,#e2e7ee 100%)}
+.hero-img::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1.5px solid var(--silver-3);border-radius:calc(var(--radius) + 8px);pointer-events:none}
+.hero-img>img{position:relative;z-index:1;border:1px solid var(--silver-2)}
+.hero-flag,.card .tag{background:linear-gradient(135deg,var(--silver-2),var(--silver-3));color:var(--on-accent);box-shadow:0 4px 14px rgba(35,40,50,.18)}
+.hero-card{border:1px solid var(--line);z-index:2}
+.btn-wa{background:linear-gradient(135deg,#c9d1dc,#9aa5b3);color:var(--on-accent);box-shadow:inset 0 1px 0 rgba(255,255,255,.65)}
+.btn-wa:hover{background:linear-gradient(135deg,#b7c1cd,#8793a2);color:var(--on-accent)}
+.btn-primary{background:linear-gradient(145deg,#363d47,#23272e)}
+.btn-primary:hover{background:linear-gradient(145deg,#454d59,#2b3038)}
+.wa-float{background:linear-gradient(135deg,#c9d1dc,#9aa5b3);color:var(--on-accent)}
+.card{border-color:#dde2e9}
+.card:hover{border-color:var(--silver-3)}
+.card .ph{background:var(--silver-1)}
+.trustrow{box-shadow:var(--shadow-sm)}
+.trustrow .ic{background:linear-gradient(145deg,var(--silver-1),var(--surface-3))}
+.trustrow .ic svg{stroke:var(--accent-ink)}
+.cat-tile{border:1px solid var(--silver-2)}
+.sizebtn.on{background:linear-gradient(160deg,#ffffff,var(--accent-soft))}
+.filters .tab.on{background:var(--primary);border-color:var(--primary)}
+.fabrics button.on{background:var(--primary);border-color:var(--primary);color:#fff}
+.swatch.on{border-color:var(--primary);box-shadow:0 0 0 2px var(--silver-2)}
+.panel{background:linear-gradient(165deg,#ffffff,var(--surface-2))}
+.orderwrap{background:linear-gradient(155deg,#313842,#20242b);border-color:#454d59;box-shadow:var(--shadow)}
+.orderwrap .eyebrow{color:#c9d1dc}
+.orderwrap .eyebrow::before{background:var(--silver-3)}
+footer h3{color:#ffffff}
+.steps li::before{background:linear-gradient(145deg,#454d59,#23272e)}
+.price .exact{background:var(--silver-1);border-color:var(--silver-3);color:var(--accent-ink)}
+.exact-banner{background:var(--silver-1);border-color:var(--silver-3)}
+
+/* bed listings: separate type, every size, two prices */
+.bedtypes{display:flex;flex-wrap:wrap;gap:7px}
+.ptable{width:100%;border-collapse:collapse;font-size:.9rem}
+.ptable th{text-align:left;color:var(--muted);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;padding:6px 6px;border-bottom:1.5px solid var(--line)}
+.ptable td{padding:4px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+.ptable .sz{font-weight:700;white-space:nowrap}
+.ptable button{font:inherit;font-weight:800;background:var(--surface-2);border:1.5px solid var(--line);border-radius:999px;
+  padding:7px 12px;cursor:pointer;color:var(--ink);min-height:38px;white-space:nowrap}
+.ptable button:hover{border-color:var(--accent)}
+.ptable button.on{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
+.ptable tr.on td{background:var(--accent-soft)}
+.bedmeta{font-size:.86rem;color:var(--muted);margin:0}
+.bedmeta b{color:var(--ink)}
+.bedmeta a{font-weight:700}
+@media(max-width:520px){.ptable{font-size:.84rem}.ptable button{padding:7px 9px}.ptable td,.ptable th{padding-left:3px;padding-right:3px}}
+
+/* responsive */
+@media(max-width:980px){
+  .cat-tiles{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
 @media(max-width:900px){
-  .hero-in{grid-template-columns:1fr;padding-top:28px;padding-bottom:34px}
+  .wrap{padding:0 16px}
+  .header-in{flex-wrap:wrap;gap:12px;padding-top:12px;padding-bottom:12px}
+  .menu-btn{display:grid}
+  .header-wa{margin-left:auto;padding:11px 17px}
+  .searchbox{order:4;flex-basis:100%}
+  .logo .name{font-size:1.42rem}
+  .logo .crown{width:42px;height:42px}
+  nav.cats{display:none}
+  nav.cats.open{display:block}
+  nav.cats .wrap{flex-direction:column;align-items:stretch;padding-top:8px;padding-bottom:12px}
+  nav.cats a{padding:13px 14px;border-radius:var(--radius-sm);font-size:1rem}
+  .hero-in{grid-template-columns:1fr;gap:30px;padding-top:36px;padding-bottom:40px}
   .trustrow{grid-template-columns:1fr 1fr}
+  .trustrow .t:nth-child(3){border-left:0}
+  .trustrow .t:nth-child(n+3){border-top:1px solid var(--line)}
   .sizes{grid-template-columns:repeat(2,1fr)}
   .sizes .sizebtn:last-child{grid-column:1/-1}
   .split{grid-template-columns:1fr}
   form.order{grid-template-columns:1fr}
-  .orderwrap{padding:22px 18px}
+  .orderwrap{padding:26px 20px}
+  section{padding:44px 0 4px}
   .stickybar{display:flex}
-  .wa-float{bottom:calc(150px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));padding:13px 16px}
-  .searchbox{order:3;flex-basis:100%}
-  .logo .name{font-size:1.35rem}
-  nav.cats .wrap{flex-wrap:wrap;overflow-x:visible}
+  .wa-float{bottom:calc(150px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));padding:13px 17px}
+}
+@media(max-width:520px){
+  .trustrow{grid-template-columns:1fr}
+  .trustrow .t{border-left:0!important}
+  .trustrow .t+.t{border-top:1px solid var(--line)}
+  .cat-tiles{gap:11px}
+  .cat-tile .cap b{font-size:1.18rem}
+  .grid{grid-template-columns:1fr}
+  .hero-card{left:12px;bottom:12px;padding:13px 16px}
+  .hero-card .big{font-size:1.7rem}
+  .foot-grid{grid-template-columns:1fr}
+  .header-wa .wa-txt{display:none}
+  .header-wa{padding:11px 14px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+@media(max-width:900px){
+  .hero-in{padding-top:22px}
+  .eyebrow{margin-bottom:10px}
+  .hero h1{font-size:2.05rem}
+  .hero p.lead{margin:14px 0 16px;font-size:1.05rem}
+  .deal-chips{margin-bottom:18px;gap:8px}
+  .deal-chips a{padding:8px 14px}
+}
 </style>
 </head>
 <body>
 
-<div class="trustbar">Free UK home delivery &nbsp;•&nbsp; <b>Cash on delivery</b> &nbsp;•&nbsp; Check your furniture before you pay &nbsp;•&nbsp; No online payment needed</div>
+<div class="announce">Free UK home delivery &nbsp;•&nbsp; <b>Cash on delivery</b> &nbsp;•&nbsp; Check your furniture before you pay &nbsp;•&nbsp; No online payment needed</div>
 
 <header class="site">
   <div class="wrap header-in">
     <a class="logo" href="#top" aria-label="Royal Cart home">
-      <span class="crown" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M3 18h18M4 16l-1-8 5 4 4-7 4 7 5-4-1 8H4z" stroke="#C9A227" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+      <span class="crown" aria-hidden="true"><svg width="27" height="27" viewBox="0 0 24 24" fill="none"><path d="M3 18h18M4 16l-1-8 5 4 4-7 4 7 5-4-1 8H4z" stroke="#D3DAE3" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
       <span><span class="name">Royal Cart</span><span class="tag">UK Furniture Store</span></span>
     </a>
     <form class="searchbox" id="searchForm" role="search">
       <input id="searchInput" type="search" placeholder="Search exact size — try “king size mattress” or “single bed”" aria-label="Search products by exact size">
       <button type="submit">Search</button>
     </form>
-    <a class="btn btn-wa" href="https://wa.me/447310300599?text=Hello%20Royal%20Cart%2C%20I%20need%20help%20choosing%20furniture." target="_blank" rel="noopener">WhatsApp us</a>
+    <a class="btn btn-wa header-wa" href="https://wa.me/447310300599?text=Hello%20Royal%20Cart%2C%20I%20need%20help%20choosing%20furniture." target="_blank" rel="noopener">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+      <span class="wa-txt">WhatsApp us</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
   </div>
-  <nav class="cats" aria-label="Categories">
+  <nav class="cats" id="mainNav" aria-label="Categories">
     <div class="wrap">
       <a href="#deals" class="hot">★ Deals</a>
       <a href="#shop" data-catlink="beds">Beds</a>
@@ -211,6 +412,7 @@ footer li a{color:#c8d3ec;text-decoration:none;padding:6px 0;display:inline-bloc
       <a href="#shop" data-catlink="wardrobes">Wardrobes</a>
       <a href="#shop" data-catlink="sofas">Sofas</a>
       <a href="#sizes">Shop by Size</a>
+      <a href="#gallery">Bed Photos</a>
       <a href="#colours">Bed Colours</a>
       <a href="#delivery">Delivery</a>
       <a href="#faq">FAQ</a>
@@ -223,52 +425,85 @@ footer li a{color:#c8d3ec;text-decoration:none;padding:6px 0;display:inline-bloc
   <div class="hero">
     <div class="wrap hero-in">
       <div>
-        <div class="kicker">Beds • Mattresses • Wardrobes • Sofas</div>
-        <h1>Beautiful furniture, <span class="gold">honest prices,</span> delivered free to your home.</h1>
+        <div class="eyebrow">Beds · Mattresses · Wardrobes · Sofas</div>
+        <h1>Beautiful furniture, <em>honest prices,</em> delivered free to your home.</h1>
         <p class="lead">Choose your exact size and colour. We deliver free across the UK — you check your furniture first, then pay cash on delivery. No online payment needed.</p>
         <div class="deal-chips">
           <a href="#deals">Single bed + mattress <b>£145</b></a>
           <a href="#deals">Double bed + mattress <b>£175</b></a>
-          <a href="#deals">King luxury bed + mattress <b>£230</b></a>
-          <a href="#deals">Double ottoman + mattress <b>£300</b></a>
+          <a href="#deals">King Gio Panel bed + mattress <b>£230</b></a>
+          <a href="#deals">Double ottoman + mattress <b>£350</b></a>
         </div>
         <div class="hero-cta">
-          <a class="btn btn-navy" href="#deals">Shop the deals</a>
+          <a class="btn btn-primary" href="#deals">Shop the deals</a>
           <a class="btn btn-wa" href="https://wa.me/447310300599?text=Hello%20Royal%20Cart%2C%20please%20send%20me%20today%27s%20bed%20deals." target="_blank" rel="noopener">Order on WhatsApp</a>
         </div>
-        <p class="hero-note">WhatsApp only: <b>+44 7310 300599</b> — calls are closed, please message us and we reply fast.</p>
+        <p class="hero-note">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>
+          <span>WhatsApp only: <b>+44 7310 300599</b> — calls are closed, please message us and we reply fast.</span>
+        </p>
       </div>
       <div class="hero-img">
-        <img src="assets/bed10.webp" alt="Steel blue crushed velvet luxury bed with panel headboard, footboard and mattress" fetchpriority="high">
-        <div class="hero-badge"><div class="big">£230</div><div class="small">King luxury bed + mattress<br>Free delivery • Cash on delivery</div></div>
+        <img src="RCIMG0" alt="Grey divan double bed with mattress and storage drawers" fetchpriority="high">
+        <span class="hero-flag">Double divan deal</span>
+        <div class="hero-card">
+          <span class="big">£175</span>
+          <span class="small"><b>Double divan bed + mattress</b><br>Free delivery · Cash on delivery</span>
+        </div>
       </div>
     </div>
   </div>
 
   <div class="wrap">
     <div class="trustrow">
-      <div class="t"><div class="ic">🚚</div><b>Free home delivery</b><span>Delivered to your door across the UK.</span></div>
-      <div class="t"><div class="ic">💷</div><b>Cash on delivery</b><span>No online payment. Pay when it arrives.</span></div>
-      <div class="t"><div class="ic">👀</div><b>Check before you pay</b><span>See your furniture first, then pay.</span></div>
-      <div class="t"><div class="ic">💬</div><b>WhatsApp ordering</b><span>Message +44 7310 300599 any time.</span></div>
+      <div class="t"><span class="ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></span><span><b>Free home delivery</b><span>Delivered to your door across the UK.</span></span></div>
+      <div class="t"><span class="ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5h.01M18 14.5h.01"/></svg></span><span><b>Cash on delivery</b><span>No online payment. Pay when it arrives.</span></span></div>
+      <div class="t"><span class="ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg></span><span><b>Check before you pay</b><span>See your furniture first, then pay.</span></span></div>
+      <div class="t"><span class="ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg></span><span><b>WhatsApp ordering</b><span>Message +44 7310 300599 any time.</span></span></div>
     </div>
   </div>
 
+  <section id="categories"><div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">Shop by room</div><h2>Start with a category</h2>
+      <p>Beds, mattresses, wardrobes and sofas — every size with its own exact price, free delivery included.</p></div>
+    </div>
+    <div class="cat-tiles">
+      <a class="cat-tile" href="#shop" data-catlink="beds">
+        <img src="RCIMG1" alt="Pink panel bed" loading="lazy">
+        <span class="cap"><b>Beds</b><span>Divan, panel, ottoman, sleigh, wingback &amp; ambassador · from <b>£110</b></span></span>
+      </a>
+      <a class="cat-tile" href="#shop" data-catlink="mattresses">
+        <img src="RCIMG2" alt="Brand new wrapped mattress" loading="lazy">
+        <span class="cap"><b>Mattresses</b><span>Memory foam &amp; pocket sprung · from <b>£60</b></span></span>
+      </a>
+      <a class="cat-tile" href="#shop" data-catlink="wardrobes">
+        <img src="RCIMG3" alt="Wardrobe with mirrors and drawers" loading="lazy">
+        <span class="cap"><b>Wardrobes</b><span>2 to 8 doors, mirrors &amp; drawers · from <b>£100</b></span></span>
+      </a>
+      <a class="cat-tile" href="#shop" data-catlink="sofas">
+        <img src="RCIMG4" alt="Family fabric sofa" loading="lazy">
+        <span class="cap"><b>Sofas</b><span>Fabric, corner &amp; velvet · <b>ask price</b></span></span>
+      </a>
+    </div>
+  </div></section>
+
   <section id="deals"><div class="wrap">
     <div class="sec-head">
-      <div><h2>Today’s best deals</h2><p>Bed + mattress sets at our most popular prices. Every deal includes free home delivery and cash on delivery.</p></div>
+      <div><div class="eyebrow">Best value sets</div><h2>Today’s best deals</h2><p>Bed + mattress sets at our most popular prices. Every deal includes free home delivery and cash on delivery.</p></div>
       <a class="btn btn-outline" href="#shop">See all furniture</a>
     </div>
     <div class="grid" id="dealGrid"></div>
   </div></section>
 
   <section id="sizes"><div class="wrap">
-    <div class="sec-head"><div><h2>Shop by exact size</h2><p>Tap a size and you will see only that size, with that size’s exact price. No wrong sizes, no “from” prices.</p></div></div>
+    <div class="sec-head"><div><div class="eyebrow">No wrong sizes</div><h2>Shop by exact size</h2><p>Tap a size and you will see only that size, with that size’s exact price. No wrong sizes, no “from” prices.</p></div></div>
     <div class="sizes" id="sizeButtons"></div>
   </div></section>
 
   <section id="shop"><div class="wrap">
-    <div class="sec-head"><div><h2>Shop Royal Cart</h2><p>Every bed and mattress size has its own exact price. Pick size, colour and with or without mattress — then order on WhatsApp.</p></div></div>
+    <div class="sec-head"><div><div class="eyebrow">The full collection</div><h2>Shop Royal Cart</h2><p>Every bed type has its own separate listing. Every size shows two exact prices — Bed Only and With Mattress. Tap a price to choose it, pick your colour, then order on WhatsApp.</p></div></div>
+    <div class="filters" id="bedTypeChips" aria-label="Bed types"></div>
     <div class="filters">
       <div class="tabs" id="catTabs" aria-label="Category filter">
         <button class="tab on" data-cat="all">All</button>
@@ -289,28 +524,34 @@ footer li a{color:#c8d3ec;text-decoration:none;padding:6px 0;display:inline-bloc
     <p class="count" id="resultCount"></p>
     <div class="grid" id="productGrid"></div>
     <div class="extras" aria-label="Optional extras">
-      <span>Extras: drawers £15 each</span><span>Solid board £30</span><span>Ottoman box £70</span>
-      <span>Metal gas lift £100</span><span>USB charging £40</span><span>12″ mattress upgrade +£30 where available</span>
+      <span>Extras: drawer £15 each</span><span>Solid board £30</span><span>Gas lift ottoman £100</span><span>Ottoman box £70</span>
+      <span>Assembly £30–£50</span><span>Headboard 54″ £40 · 60″ £60 · 66″ £70 · 70″ £100</span><span>Stairs £10 per floor</span>
+      <span>USB charging £40</span>
     </div>
   </div></section>
 
   <section id="gallery"><div class="wrap">
-    <div class="sec-head"><div><h2>Luxury bed gallery</h2><p>Our beds in real colours — red, steel blue, pink, cream, royal blue, teal, navy and more. Tap any photo to see it big.</p></div></div>
+    <div class="sec-head"><div><div class="eyebrow">102 real bed photos</div><h2>Bed photo gallery</h2><p>Real photos of our divan, panel, ottoman, sleigh, wingback and luxury beds. Each photo shows one size and colour — every bed is made in Single 3ft, Small Double 4ft, Double 4ft6, King 5ft and Super King 6ft, in 43 colours. Tap any photo to see it big.</p></div></div>
+    <div class="filters"><div class="tabs" id="galleryTabs" aria-label="Gallery filter"></div></div>
+    <p class="count" id="galleryCount"></p>
     <div class="gallery" id="galleryGrid"></div>
+    <p style="margin-top:20px"><button class="btn btn-outline" type="button" id="galleryMore">Show all photos</button></p>
+    <div class="sec-head" style="margin-top:44px"><div><div class="eyebrow">More colours</div><h2>Beds in more colours</h2><p>More of our beds in red, steel blue, pink, cream, royal blue, teal and navy.</p></div></div>
+    <div class="gallery" id="userGalleryGrid"></div>
   </div></section>
 
   <section id="stock"><div class="wrap">
-    <div class="sec-head"><div><h2>Real mattress stock</h2><p>Brand new mattresses, wrapped and ready. This is our real stock — what you order is what arrives at your door.</p></div></div>
+    <div class="sec-head"><div><div class="eyebrow">Ready to deliver</div><h2>Real mattress stock</h2><p>Brand new mattresses, wrapped and ready. This is our real stock — what you order is what arrives at your door.</p></div></div>
     <div class="stock">
-      <img src="assets/bed1.webp" alt="Brand new wrapped 3ft single bamboo mattress, real stock" loading="lazy" data-zoom>
-      <img src="assets/bed2.webp" alt="Stack of brand new wrapped mattresses in stock" loading="lazy" data-zoom>
-      <img src="assets/bed3.webp" alt="Wrapped pocket mattress standing in our warehouse" loading="lazy" data-zoom>
-      <img src="assets/bed4.webp" alt="Stack of brand new wrapped double mattresses ready for delivery" loading="lazy" data-zoom>
+      <img src="RCIMG5" alt="Brand new wrapped 3ft single bamboo mattress, real stock" loading="lazy" data-zoom>
+      <img src="RCIMG6" alt="Stack of brand new wrapped mattresses in stock" loading="lazy" data-zoom>
+      <img src="RCIMG2" alt="Wrapped pocket mattress standing in our warehouse" loading="lazy" data-zoom>
+      <img src="RCIMG7" alt="Stack of brand new wrapped double mattresses ready for delivery" loading="lazy" data-zoom>
     </div>
   </div></section>
 
   <section id="colours"><div class="wrap">
-    <div class="sec-head"><div><h2>Bed colour chart</h2><p>Choose your fabric and colour. 43 colours across crushed velvet, plush velvet, chenille, Naples and leather. Tap a colour and it goes into your order.</p></div></div>
+    <div class="sec-head"><div><div class="eyebrow">Make it yours</div><h2>Bed colour chart</h2><p>Choose your fabric and colour. 43 colours across crushed velvet, plush velvet, chenille, Naples and leather. Tap a colour and it goes into your order.</p></div></div>
     <div class="split">
       <div>
         <div class="fabrics" id="fabricTabs"></div>
@@ -320,24 +561,24 @@ footer li a{color:#c8d3ec;text-decoration:none;padding:6px 0;display:inline-bloc
       <div class="panel">
         <h3>Full colour chart</h3>
         <p>See every fabric and shade together. Message us on WhatsApp and we will send a close photo of your exact colour before you order.</p>
-        <img src="assets/bed-colour-chart.jpg" alt="Royal Cart bed fabric and colour chart" loading="lazy" data-zoom style="border-radius:14px;cursor:zoom-in">
-        <p style="margin-top:14px"><a class="btn btn-wa" href="https://wa.me/447310300599?text=Hello%20Royal%20Cart%2C%20please%20send%20me%20the%20bed%20colour%20chart." target="_blank" rel="noopener">Get colour photos on WhatsApp</a></p>
+        <img src="RCIMG8" alt="Royal Cart bed fabric and colour chart" loading="lazy" data-zoom style="border-radius:12px;cursor:zoom-in">
+        <p style="margin-top:16px"><a class="btn btn-wa" href="https://wa.me/447310300599?text=Hello%20Royal%20Cart%2C%20please%20send%20me%20the%20bed%20colour%20chart." target="_blank" rel="noopener">Get colour photos on WhatsApp</a></p>
       </div>
     </div>
   </div></section>
 
   <section id="delivery"><div class="wrap">
-    <div class="sec-head"><div><h2>Delivery &amp; payment</h2><p>Simple and safe: free home delivery, check your furniture, then pay cash. No card, no online payment, no surprises.</p></div></div>
+    <div class="sec-head"><div><div class="eyebrow">Simple &amp; safe</div><h2>Delivery &amp; payment</h2><p>Free home delivery, check your furniture, then pay cash. No card, no online payment, no surprises.</p></div></div>
     <div class="split">
       <div class="panel">
         <h3>Check your postcode</h3>
         <p>Enter your postcode and we will tell you the next step. We confirm your exact delivery day on WhatsApp before anything is sent.</p>
         <form class="postcode" id="postcodeForm">
           <input id="postcodeInput" placeholder="e.g. M1 2AB" aria-label="Your postcode" autocomplete="postal-code">
-          <button class="btn btn-navy" type="submit">Check</button>
+          <button class="btn btn-primary" type="submit">Check</button>
         </form>
         <p class="msg" id="postcodeMsg" aria-live="polite"></p>
-        <h3 style="margin-top:22px">Areas we deliver to</h3>
+        <h3 style="margin-top:24px">Areas we deliver to</h3>
         <div class="areas">
           <span>Manchester</span><span>London</span><span>Birmingham</span><span>Glasgow</span><span>Newcastle</span>
           <span>Southampton</span><span>Portsmouth</span><span>Hull</span><span>Grimsby</span><span>York</span>
@@ -346,30 +587,33 @@ footer li a{color:#c8d3ec;text-decoration:none;padding:6px 0;display:inline-bloc
       </div>
       <div class="panel">
         <h3>How ordering works</h3>
-        <p><b>1.</b> Choose your bed, mattress, wardrobe or sofa — exact size, colour and price on this page.</p>
-        <p><b>2.</b> Fill the order form below. It opens WhatsApp with your full order ready to send.</p>
-        <p><b>3.</b> We confirm your order and delivery day on WhatsApp.</p>
-        <p><b>4.</b> We deliver free to your home. Check your furniture, then pay cash on delivery.</p>
-        <p><a class="btn btn-wa" href="https://wa.me/447310300599?text=Hello%20Royal%20Cart%2C%20I%20want%20to%20order.%20Please%20help%20me." target="_blank" rel="noopener">Start on WhatsApp</a></p>
+        <ol class="steps">
+          <li><span><b>Choose</b> your bed, mattress, wardrobe or sofa — exact size, colour and price on this page.</span></li>
+          <li><span><b>Fill the order form</b> below. It opens WhatsApp with your full order ready to send.</span></li>
+          <li><span><b>We confirm</b> your order and delivery day on WhatsApp.</span></li>
+          <li><span><b>We deliver free</b> to your home. Check your furniture, then pay cash on delivery.</span></li>
+        </ol>
+        <p style="margin-top:18px"><a class="btn btn-wa" href="https://wa.me/447310300599?text=Hello%20Royal%20Cart%2C%20I%20want%20to%20order.%20Please%20help%20me." target="_blank" rel="noopener">Start on WhatsApp</a></p>
       </div>
     </div>
   </div></section>
 
   <section id="faq"><div class="wrap">
-    <div class="sec-head"><div><h2>Questions, answered</h2></div></div>
+    <div class="sec-head"><div><div class="eyebrow">Good to know</div><h2>Questions, answered</h2></div></div>
     <details class="faq"><summary>Do I pay online?</summary><p>No. There is no online payment. You pay cash on delivery, after you have checked your furniture at your door.</p></details>
     <details class="faq"><summary>Is delivery really free?</summary><p>Yes, home delivery is free. Message us your postcode on WhatsApp and we confirm your delivery day before your order is sent.</p></details>
     <details class="faq"><summary>What sizes do beds and mattresses come in?</summary><p>Single 3ft, Small Double 4ft, Double 4ft6, King 5ft and Super King 6ft. Use the exact size buttons above and you will only see prices for your size.</p></details>
     <details class="faq"><summary>Can I choose my bed colour and fabric?</summary><p>Yes. Choose from 43 colours in crushed velvet, plush velvet, chenille, Naples or leather in the colour chart above. We can send a close photo of your colour on WhatsApp.</p></details>
-    <details class="faq"><summary>Can I add drawers or storage?</summary><p>Yes. Drawers are £15 each, solid board £30, ottoman box £70, metal gas lift £100 and USB charging £40. Add them in the order form.</p></details>
+    <details class="faq"><summary>Can I add drawers or storage?</summary><p>Yes. Drawer £15 each, solid board £30, gas lift ottoman £100, ottoman box £70, assembly £30–£50, headboard 54″ £40 / 60″ £60 / 66″ £70 / 70″ £100, and stairs £10 per floor. Add them in the order form.</p></details>
     <details class="faq"><summary>How do I order?</summary><p>Tap “Order” on any product, fill your name, phone, address and postcode, then send. The form opens WhatsApp to +44 7310 300599 with your order ready. WhatsApp only — calls are closed.</p></details>
     <details class="faq"><summary>What about sofa prices?</summary><p>Sofa prices depend on size and fabric, so message us on WhatsApp with the sofa you like and we will give you today’s exact price. Free delivery and cash on delivery still apply.</p></details>
   </div></section>
 
   <section id="order"><div class="wrap">
     <div class="orderwrap">
+      <div class="eyebrow">Nothing to pay now</div>
       <h2>Order now — pay on delivery</h2>
-      <p class="sub">Fill this form and tap the gold button. WhatsApp opens with your complete order ready to send to Royal Cart (+44 7310 300599). Nothing to pay now.</p>
+      <p class="sub">Fill this form and tap the silver button. WhatsApp opens with your complete order ready to send to Royal Cart (+44 7310 300599).</p>
       <form class="order" id="orderForm" novalidate>
         <div class="field"><label for="fName">Your name *</label><input id="fName" autocomplete="name" placeholder="Full name"></div>
         <div class="field"><label for="fPhone">Phone / WhatsApp number *</label><input id="fPhone" type="tel" autocomplete="tel" placeholder="07xxx xxxxxx"></div>
@@ -397,18 +641,42 @@ footer li a{color:#c8d3ec;text-decoration:none;padding:6px 0;display:inline-bloc
           </select>
         </div>
         <div class="field"><label for="fHeadboard">Headboard</label>
-          <select id="fHeadboard"><option>Standard headboard</option><option>Floor standing headboard (ask price)</option><option>No headboard</option><option>— (mattress only)</option></select>
+          <select id="fHeadboard">
+            <option value="Standard headboard" data-add="0">Standard headboard</option>
+            <option value="54 inch headboard (+£40)" data-add="40">54″ headboard (+£40)</option>
+            <option value="60 inch headboard (+£60, custom — deposit)" data-add="60">60″ headboard (+£60, custom — deposit)</option>
+            <option value="66 inch headboard (+£70, custom — deposit)" data-add="70">66″ headboard (+£70, custom — deposit)</option>
+            <option value="70 inch headboard (+£100, custom — deposit)" data-add="100">70″ headboard (+£100, custom — deposit)</option>
+            <option value="No headboard" data-add="0">No headboard</option>
+            <option value="—" data-add="0">— (mattress only)</option>
+          </select>
+        </div>
+        <div class="field"><label for="fAssembly">Assembly</label>
+          <select id="fAssembly">
+            <option value="No assembly" data-add="0">No assembly</option>
+            <option value="Assembly (+£30)" data-add="30">Assembly — Divan / Luxury (+£30)</option>
+            <option value="Assembly (+£40)" data-add="40">Assembly — Gas lift (+£40)</option>
+            <option value="Assembly (+£50)" data-add="50">Assembly — Ottoman / Ambassador (+£50)</option>
+          </select>
+        </div>
+        <div class="field"><label for="fStairs">Stairs</label>
+          <select id="fStairs">
+            <option value="No stairs" data-add="0">No stairs / ground floor</option>
+            <option value="Stairs 1 floor (+£10)" data-add="10">1 floor (+£10)</option>
+            <option value="Stairs 2 floors (+£20)" data-add="20">2 floors (+£20)</option>
+            <option value="Stairs 3 floors (+£30)" data-add="30">3 floors (+£30)</option>
+          </select>
         </div>
         <div class="field"><label for="fCompany">Company (optional)</label><input id="fCompany" autocomplete="organization" placeholder="Only if ordering for a business"></div>
         <div class="field"><label for="fNotes">Notes</label><input id="fNotes" placeholder="Anything we should know?"></div>
         <div class="totalbar">
-          <span>Price to pay on delivery<br><span style="color:#aebadd;font-size:.86rem">Free delivery included. Check before you pay.</span></span>
+          <span>Price to pay on delivery<br><span style="opacity:.75;font-size:.86rem">Free delivery included. Check before you pay.</span></span>
           <span class="amt" id="orderTotal">Ask us</span>
         </div>
-        <p class="msg" id="orderMsg" style="grid-column:1/-1;color:#ffd97a;margin:0" aria-live="polite"></p>
+        <p class="msg" id="orderMsg" style="grid-column:1/-1;color:#e8edf3;margin:0" aria-live="polite"></p>
         <div class="order-actions">
-          <button class="btn btn-wa" type="submit" style="font-size:1.05rem;padding:15px 26px">Send order on WhatsApp</button>
-          <button class="btn btn-gold" type="button" id="copyOrder">Copy order text</button>
+          <button class="btn btn-wa" type="submit" style="font-size:1.05rem;padding:16px 28px">Send order on WhatsApp</button>
+          <button class="btn btn-outline" type="button" id="copyOrder" style="color:var(--order-ink)">Copy order text</button>
         </div>
       </form>
     </div>
@@ -441,8 +709,10 @@ footer li a{color:#c8d3ec;text-decoration:none;padding:6px 0;display:inline-bloc
       <li>Exact size, exact price</li><li>No online payment needed</li>
     </ul></div>
   </div>
-
-  <p style="margin-top:26px;font-size:.88rem">© Royal Cart. Prices include free UK home delivery. Cash on delivery — check your furniture before you pay.</p>
+  <div class="foot-base">
+    <span>© Royal Cart. Prices include free UK home delivery.</span>
+    <span>Cash on delivery — check your furniture before you pay.</span>
+  </div>
 </div></footer>
 
 <a class="wa-float" href="https://wa.me/447310300599?text=Hello%20Royal%20Cart%2C%20I%20need%20help%20with%20furniture." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
@@ -450,86 +720,108 @@ footer li a{color:#c8d3ec;text-decoration:none;padding:6px 0;display:inline-bloc
   WhatsApp
 </a>
 <div class="stickybar">
-  <a class="btn btn-navy" href="#order">Order now</a>
+  <a class="btn btn-primary" href="#order">Order now</a>
   <a class="btn btn-wa" href="https://wa.me/447310300599?text=Hello%20Royal%20Cart%2C%20I%20want%20to%20order." target="_blank" rel="noopener">WhatsApp</a>
 </div>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo viewer">
   <button type="button" id="lightboxClose" aria-label="Close photo">×</button>
-  <img id="lightboxImg" src="assets/bed10.webp" alt="Enlarged product photo">
+  <img id="lightboxImg" src="RCIMG0" alt="Enlarged product photo">
 </div>
 <div class="toast" id="toast" aria-live="polite"></div>
 
 <script>
 var WA = "447310300599";
 var SIZES = ["3ft Single","4ft Small Double","4ft6 Double","5ft King","6ft Super King"];
-var BED_COLOURS = ["Grey","Charcoal","Black","Cream","Brown","Blue","Royal Blue","Steel Blue","Navy","Teal","Red","Pink","Silver","Beige"];
-var COLOUR_IMG = {"Grey":"assets/bed15.webp","Blue":"assets/bed6.webp","Royal Blue":"assets/bed7.webp","Steel Blue":"assets/bed10.webp","Red":"assets/bed5.webp","Pink":"assets/bed11.webp","Cream":"assets/bed16.webp","Silver":"assets/bed12.webp","Teal":"assets/bed17.webp","Navy":"assets/bed18.webp","Beige":"assets/bed14.webp","Charcoal":"assets/bed13.webp"};
+var BED_COLOURS = ["Grey","Charcoal","Black","Cream","Beige","Brown","Chocolate","Silver","White","Navy","Royal Blue","Steel Blue","Sky Blue","Teal","Turquoise","Emerald","Olive","Mustard","Gold","Red","Burgundy","Wine","Pink","Blush","Rose","Purple","Lilac","Lavender","Orange","Peach","Coral","Yellow","Lemon","Mint","Sage","Stone","Taupe","Mink","Camel","Tan","Denim","Slate","Graphite"];
 var WARD_COLOURS = ["White","Grey","Black","Brown","Cream","Blue"];
 var SOFA_COLOURS = ["Grey","Charcoal","Cream","Brown","Blue","Beige"];
 
-/* beds: prices per size [bed only, with mattress] — Single, Small Double, Double, King, Super King */
+/* Separate listing for every bed type. Prices: latest Dura Beds 2027 + Night Sleep lists.
+   Per size [Bed Only, With Mattress]: Single 3ft, Small Double 4ft, Double 4ft6, King 5ft, Super King 6ft.
+   Divan Super King 6ft: owner chose Dura price £170 bed only / £230 with mattress (25 Dec 2026). */
+var P_FLAT = [[150,180],[170,210],[170,210],[180,230],[240,310]];   /* Florida / Gio Panel / Cube / Plain */
+var P_PANEL = [[160,190],[180,220],[180,220],[190,240],[250,320]];  /* Panel Wingline / Panel Bumper Line / Hilton */
+var P_LUX = [[170,210],[210,250],[210,250],[230,280],[260,330]];    /* Sleigh / Arizona Castle / Oxford Wingback */
+var P_AMB = [[300,360],[350,420],[350,420],[370,450],[400,500]];    /* Ambassador / Mini Ambassador */
+var STORE_FLAT = "Storage: solid board +£30 · gas lift ottoman +£100 · ottoman box +£70";
 var BEDS = [
- ["Divan Bed","assets/bed15.webp","Our best-selling divan bed with padded headboard. Drawers +£15 each, solid board +£30.",[[110,145],[120,175],[120,175],[140,195],[170,230]],true,"Best seller"],
- ["Luxury Bed — Gio / Florida / Hilton","assets/bed10.webp","Luxury panel bed in Gio, Florida and Hilton designs. Solid board +£30, gas lift ottoman +£100.",[[150,180],[170,210],[170,210],[180,230],[240,310]],true,"Luxury"],
- ["Luxury Bed — Panel Wingline","assets/bed13.webp","Panel Wingline, Panel Bumper and Hilton luxury frames with tall padded headboard.",[[160,190],[180,220],[180,220],[190,240],[250,320]],false,"Luxury"],
- ["Luxury Beds Golden Line","assets/bed5.webp","Golden Line range: Golden Wave, Sleigh, Oxford and Arizona. Statement headboard and footboard.",[[170,210],[210,250],[210,250],[230,280],[260,330]],true,"Golden Line"],
- ["Luxury Divan Ottoman — 46″ Headboard","assets/bed12.webp","Divan ottoman storage bed with tall 46 inch headboard. Luxury footboard +£40.",[[200,250],[250,300],[250,300],[280,330],[350,440]],true,"Storage"],
- ["Divan Ottoman Storage Bed Frame","assets/bed9.webp","Lift-up ottoman storage frame — hide bedding inside. Attached footboard +£40, 60″ headboard +£60.",[[250,300],[300,350],[300,350],[330,400],[400,450]],false,"Storage"],
- ["Ambassador Bed","assets/bed16.webp","Ambassador prime bed, deep padded frame. Mini Ambassador same price. 54″ headboard +£60.",[[300,360],[350,420],[350,420],[370,450],[400,500]],true,"Premium"]
+ ["Divan Bed","RCIMG0","Our best-selling divan bed with padded headboard, in 43 colours.",[[110,145],[120,175],[120,175],[140,195],[170,230]],true,"Best seller","Storage: drawers +£15 each · solid board +£30",30],
+ ["Gio Panel Bed","RCIMG1","Flat panel frame bed with tall padded panel headboard and footboard.",P_FLAT,true,"Panel",STORE_FLAT,30],
+ ["Florida Bed","RCIMG9","Florida flat panel frame bed with padded headboard, in 43 colours.",P_FLAT,false,"Panel",STORE_FLAT,30],
+ ["Cube Bed","RCIMG10","Cube flat frame bed with deep cube-padded headboard and footboard.",P_FLAT,false,"Panel",STORE_FLAT,30],
+ ["Plain Panel Bed","RCIMG11","Plain flat panel frame bed — clean, simple panel headboard.",P_FLAT,false,"Panel",STORE_FLAT,30],
+ ["Gio Wing Bed","RCIMG12","Gio Wing wingback panel bed with winged padded headboard.",P_FLAT,false,"Wingback",STORE_FLAT,30],
+ ["Panel Wingline Bed","RCIMG13","Panel Wingline bed with winged panel headboard, in 43 colours.",P_PANEL,true,"Panel",STORE_FLAT,30],
+ ["Panel Bumper Line Bed","RCIMG14","Panel Bumper Line bed with panel border headboard and footboard.",P_PANEL,false,"Panel",STORE_FLAT,30],
+ ["Hilton Bed","RCIMG15","Hilton panel bed with tall padded headboard, in 43 colours.",P_PANEL,false,"Panel",STORE_FLAT,30],
+ ["Sleigh Bed","RCIMG16","Luxury sleigh bed with deep buttoned headboard and footboard.",P_LUX,true,"Luxury sleigh",STORE_FLAT,30],
+ ["Arizona Castle Bed","RCIMG17","Luxury Arizona Castle bed with statement padded headboard and footboard.",P_LUX,false,"Luxury",STORE_FLAT,30],
+ ["Oxford Wingback Bed","RCIMG18","Luxury Oxford wingback bed with tall winged headboard.",P_LUX,true,"Luxury wingback",STORE_FLAT,30],
+ ["Divan Ottoman Storage Bed","RCIMG19","Lift-up ottoman storage bed — hide bedding inside the base. Attached footboard +£40.",[[250,300],[300,350],[300,350],[330,400],[400,450]],true,"Ottoman storage","Storage: full lift-up ottoman base · ottoman box +£70",50],
+ ["Ambassador Bed","RCIMG20","Ambassador prime bed, deep padded frame, headboard height 45 inch.",P_AMB,true,"Premium","Storage: solid board +£30 · gas lift ottoman +£100 · ottoman box +£70",50],
+ ["Mini Ambassador Bed","RCIMG21","Mini Ambassador bed — same prices as the Ambassador.",P_AMB,false,"Premium","Storage: solid board +£30 · gas lift ottoman +£100 · ottoman box +£70",50]
 ];
 /* mattresses: price per size, null = not made in that size */
 var MATTS = [
- ["Standard Spring Mattress","assets/bed1.webp","Great value everyday spring mattress, brand new and wrapped.",[60,75,75,95,125],false],
- ["Eco Standard Spring Mattress 8–10″","assets/bed2.webp","Eco spring mattress, 8 to 10 inches thick.",[70,80,80,100,130],false],
- ["Pascal Eco / Memory Foam Mattress","assets/bed4.webp","Pascal eco memory foam. Better sleep, brighter tomorrow.",[70,null,80,100,120],true],
- ["Memory Foam Mattress","assets/bed14.webp","Memory foam that moulds to your body for pressure-free sleep.",[80,90,90,100,140],true],
- ["Pascal Full Memory Foam Mattress","assets/bed3.webp","Pure full memory foam comfort and support.",[80,null,90,110,130],true],
- ["Full Memory Foam Mattress 8–10″","assets/bed1.webp","Full memory foam, 8 to 10 inches thick.",[80,90,90,110,140],false],
- ["Luxury Orthopaedic Mattress","assets/bed2.webp","Firmer orthopaedic support for your back.",[80,90,90,100,140],false],
- ["Orthopaedic Sprung Firm 10″ Mattress","assets/bed4.webp","Orthopaedic sprung firm mattress, 10 inches thick.",[90,100,100,120,160],false],
- ["Pocket 1000 Mattress","assets/bed3.webp","1000 individually pocketed springs — less partner disturbance.",[90,100,100,110,145],false],
- ["1000 Pocket Sprung Firm 10″ Mattress","assets/bed1.webp","1000 pocket sprung firm mattress, 10 inches thick.",[100,115,115,135,165],false],
- ["2000 Pocket Sprung Firm 10″ Mattress","assets/bed2.webp","2000 pocket springs for closer body support, 10 inches thick.",[110,125,125,145,175],false],
- ["Pocket Pillow Top 12″ Mattress","assets/bed14.webp","Pocket springs with a soft pillow top, 12 inches thick.",[130,150,170,170,220],false],
- ["3000 Pocket Sprung Firm 10″ Mattress","assets/bed4.webp","3000 pocket springs, firm luxury feel, 10 inches thick.",[140,160,160,180,210],false],
- ["Pillow Top Memory 12″ Mattress","assets/bed3.webp","Pillow top memory foam luxury, 12 inches thick.",[140,160,160,220,260],false],
- ["5000 Pocket Sprung Firm 10″ Mattress","assets/bed2.webp","Our premium 5000 pocket sprung mattress, 10 inches thick.",[160,180,180,200,260],true]
+ ["Standard Spring Mattress","RCIMG5","Great value everyday spring mattress, brand new and wrapped.",[60,75,75,95,125],false],
+ ["Eco Standard Spring Mattress 8–10″","RCIMG6","Eco spring mattress, 8 to 10 inches thick.",[70,80,80,100,130],false],
+ ["Pascal Eco / Memory Foam Mattress","RCIMG7","Pascal eco memory foam. Better sleep, brighter tomorrow.",[70,null,80,100,120],true],
+ ["Memory Foam Mattress","RCIMG22","Memory foam that moulds to your body for pressure-free sleep.",[80,90,90,100,140],true],
+ ["Pascal Full Memory Foam Mattress","RCIMG2","Pure full memory foam comfort and support.",[80,null,90,110,130],true],
+ ["Full Memory Foam Mattress 8–10″","RCIMG5","Full memory foam, 8 to 10 inches thick.",[80,90,90,110,140],false],
+ ["Luxury Orthopaedic Mattress","RCIMG6","Firmer orthopaedic support for your back.",[80,90,90,100,140],false],
+ ["Orthopaedic Sprung Firm 10″ Mattress","RCIMG7","Orthopaedic sprung firm mattress, 10 inches thick.",[90,100,100,120,160],false],
+ ["Pocket 1000 Mattress","RCIMG2","1000 individually pocketed springs — less partner disturbance.",[90,100,100,110,145],false],
+ ["1000 Pocket Sprung Firm 10″ Mattress","RCIMG5","1000 pocket sprung firm mattress, 10 inches thick.",[100,115,115,135,165],false],
+ ["2000 Pocket Sprung Firm 10″ Mattress","RCIMG6","2000 pocket springs for closer body support, 10 inches thick.",[110,125,125,145,175],false],
+ ["Pocket Pillow Top 12″ Mattress","RCIMG22","Pocket springs with a soft pillow top, 12 inches thick.",[130,150,170,170,220],false],
+ ["3000 Pocket Sprung Firm 10″ Mattress","RCIMG7","3000 pocket springs, firm luxury feel, 10 inches thick.",[140,160,160,180,210],false],
+ ["Pillow Top Memory 12″ Mattress","RCIMG2","Pillow top memory foam luxury, 12 inches thick.",[140,160,160,220,260],false],
+ ["5000 Pocket Sprung Firm 10″ Mattress","RCIMG6","Our premium 5000 pocket sprung mattress, 10 inches thick.",[160,180,180,200,260],true]
 ];
 var WARDS = [
- ["2 Door Wardrobe","assets/wardrobe-navy.jpg","Plain, mirrors, drawers and full bedroom sets.",[["Plain",130],["Male 2 Drawers",140],["Lady 1 Mirror",140],["2 Drawers + 1 Mirror",150],["2 Mirrors + 2 Drawers",160],["Full Set Without Mirror",230],["1 Mirror + 1 Chester + 1 Bedside",250]],true],
- ["3 Door Wardrobe","assets/wardrobe-fitted.jpg","Plain, mirrors, drawers and full bedroom sets.",[["Plain",220],["2 Drawers",240],["1 Mirror",240],["2 Drawers + 1 Mirror",250],["Plain Full Set Chester + 1 Bedside",350]],true],
- ["4 Door Wardrobe","assets/wardrobe.jpg","Big family storage with drawers and mirrors.",[["4 Drawers + 2 Mirrors",300],["Full Set Chester + 1 Bedside",410]],false],
- ["5 Door Wardrobe","assets/wardrobe-navy.jpg","5 door wardrobe with 2 mirrors and 4 drawers.",[["2 Mirrors + 4 Drawers",400]],false],
- ["6 Door Wardrobe","assets/wardrobe-fitted.jpg","6 door wardrobe with 2 drawers and 2 mirrors.",[["2 Drawers + 2 Mirrors",400]],false],
- ["8 Door Wardrobe","assets/wardrobe.jpg","Our biggest wardrobe: 4 mirrors and 6 drawers.",[["4 Mirrors + 6 Drawers",570]],false],
- ["Single & Individual Wardrobes","assets/wardrobe-single.jpg","Single lady and gentleman wardrobes, vanity and value models.",[["Special Single Lady with 2 Door",100],["Single Lady",110],["Single Gentleman",130],["Lady",130],["Gentleman",150],["Gentleman 3 Drawers",160],["Vanity",170]],false],
- ["Divider Wardrobes","assets/wardrobe-divider.jpg","Gentleman, lady and combi divider wardrobes.",[["Gentleman Divider",180],["Lady Divider",180],["Combi Divider",190]],false],
- ["Chest of Drawers","assets/chest.jpg","Chest of drawers in many sizes to match your wardrobe.",[["Chest",80],["4+2",120],["5+2",140],["3+3",160],["4+4",170],["5+5",190],["6+6",220],["7+7",250]],false],
- ["Chest & Bedside Sets","assets/chest-bedside.jpg","Bedside tables and chest sets to finish the bedroom.",[["Bedside",30],["Chest with Wardrobe",80],["1 Chest + 1 Bedside",150],["1 Chest + 2 Bedsides",180]],false],
- ["TV Unit, Dressing & Study Tables","assets/tv-unit.jpg","Living room TV unit, dressing tables and study table.",[["Dressing Table Mirror",40],["Dressing Table Single",120],["Study Table",130],["TV Unit",150],["Dressing Table Double",170]],false],
- ["Wardrobe Accessories","assets/wardrobe-accessories.jpg","Top boxes, mirrors and extra shelves.",[["Small Shelf",5],["Short Mirror",10],["Large Shelf",10],["Long Mirror",20],["Small Top Box",50],["Large Top Box",60]],false]
+ ["2 Door Wardrobe","RCIMG23","Plain, mirrors, drawers and full bedroom sets.",[["Plain",130],["Male 2 Drawers",140],["Lady 1 Mirror",140],["2 Drawers + 1 Mirror",150],["2 Mirrors + 2 Drawers",160],["Full Set Without Mirror",230],["1 Mirror + 1 Chester + 1 Bedside",250]],true],
+ ["3 Door Wardrobe","RCIMG24","Plain, mirrors, drawers and full bedroom sets.",[["Plain",220],["2 Drawers",240],["1 Mirror",240],["2 Drawers + 1 Mirror",250],["Plain Full Set Chester + 1 Bedside",350]],true],
+ ["4 Door Wardrobe","RCIMG3","Big family storage with drawers and mirrors.",[["4 Drawers + 2 Mirrors",300],["Full Set Chester + 1 Bedside",410]],false],
+ ["5 Door Wardrobe","RCIMG23","5 door wardrobe with 2 mirrors and 4 drawers.",[["2 Mirrors + 4 Drawers",400]],false],
+ ["6 Door Wardrobe","RCIMG24","6 door wardrobe with 2 drawers and 2 mirrors.",[["2 Drawers + 2 Mirrors",400]],false],
+ ["8 Door Wardrobe","RCIMG3","Our biggest wardrobe: 4 mirrors and 6 drawers.",[["4 Mirrors + 6 Drawers",570]],false],
+ ["Single & Individual Wardrobes","RCIMG25","Single lady and gentleman wardrobes, vanity and value models.",[["Special Single Lady with 2 Door",100],["Single Lady",110],["Single Gentleman",130],["Lady",130],["Gentleman",150],["Gentleman 3 Drawers",160],["Vanity",170]],false],
+ ["Divider Wardrobes","RCIMG26","Gentleman, lady and combi divider wardrobes.",[["Gentleman Divider",180],["Lady Divider",180],["Combi Divider",190]],false],
+ ["Chest of Drawers","RCIMG27","Chest of drawers in many sizes to match your wardrobe.",[["Chest",80],["4+2",120],["5+2",140],["3+3",160],["4+4",170],["5+5",190],["6+6",220],["7+7",250]],false],
+ ["Chest & Bedside Sets","RCIMG28","Bedside tables and chest sets to finish the bedroom.",[["Bedside",30],["Chest with Wardrobe",80],["1 Chest + 1 Bedside",150],["1 Chest + 2 Bedsides",180]],false],
+ ["TV Unit, Dressing & Study Tables","RCIMG29","Living room TV unit, dressing tables and study table.",[["Dressing Table Mirror",40],["Dressing Table Single",120],["Study Table",130],["TV Unit",150],["Dressing Table Double",170]],false],
+ ["Wardrobe Accessories","RCIMG30","Top boxes, mirrors and extra shelves.",[["Small Shelf",5],["Short Mirror",10],["Large Shelf",10],["Long Mirror",20],["Small Top Box",50],["Large Top Box",60]],false]
 ];
 var SOFAS = [
- ["Fabric Sofa","assets/sofa.jpg","Comfortable family sofa. Message us for today’s exact price in your size and colour.",[["2-seater",null],["3-seater",null]],false],
- ["Corner Sofa","assets/corner.jpg","Big corner sofa for family living. Message us for today’s exact price.",[["Corner sofa",null]],true],
- ["Velvet Sofa","assets/velvet.jpg","Soft velvet sofa in your colour. Message us for today’s exact price.",[["2-seater",null],["3-seater",null]],false]
+ ["Fabric Sofa","RCIMG4","Comfortable family sofa. Message us for today’s exact price in your size and colour.",[["2-seater",null],["3-seater",null]],false],
+ ["Corner Sofa","RCIMG31","Big corner sofa for family living. Message us for today’s exact price.",[["Corner sofa",null]],true],
+ ["Velvet Sofa","RCIMG32","Soft velvet sofa in your colour. Message us for today’s exact price.",[["2-seater",null],["3-seater",null]],false]
 ];
 
 var PRODUCTS = [];
-BEDS.forEach(function(b,i){PRODUCTS.push({id:"bed"+i,cat:"beds",name:b[0],img:b[1],desc:b[2],bedPrices:b[3],best:b[4],tag:b[5],colours:BED_COLOURS});});
+BEDS.forEach(function(b,i){PRODUCTS.push({id:"bed"+i,cat:"beds",name:b[0],img:b[1],desc:b[2],bedPrices:b[3],best:b[4],tag:b[5],storage:b[6],assembly:b[7],colours:BED_COLOURS});});
 MATTS.forEach(function(m,i){PRODUCTS.push({id:"matt"+i,cat:"mattresses",name:m[0],img:m[1],desc:m[2],prices:m[3],best:m[4],tag:"Mattress only",colours:[]});});
 WARDS.forEach(function(w,i){PRODUCTS.push({id:"ward"+i,cat:"wardrobes",name:w[0],img:w[1],desc:w[2],variants:w[3],best:w[4],tag:"Wardrobe",colours:WARD_COLOURS});});
 SOFAS.forEach(function(s,i){PRODUCTS.push({id:"sofa"+i,cat:"sofas",name:s[0],img:s[1],desc:s[2],variants:s[3],best:s[4],tag:"Ask price",colours:SOFA_COLOURS});});
 
 var DEALS = [
- {title:"Single Deal",name:"Divan Bed — Single 3ft, with mattress",price:145,img:"assets/bed15.webp",note:"Bed + mattress set • Free delivery",order:"Divan Bed — 3ft Single — With mattress",colour:"Grey"},
- {title:"Double Deal",name:"Divan Bed — Double 4ft6, with mattress",price:175,img:"assets/bed6.webp",note:"Bed + mattress set • Drawers available +£15 each",order:"Divan Bed — 4ft6 Double — With mattress",colour:"Blue"},
- {title:"King Luxury Deal",name:"Luxury Gio / Florida / Hilton — King 5ft, with mattress",price:230,img:"assets/bed10.webp",note:"Luxury panel bed + mattress • Free delivery",order:"Luxury Bed Gio/Florida/Hilton — 5ft King — With mattress",colour:"Steel Blue"},
- {title:"Ottoman Deal",name:"Luxury Divan Ottoman — Double 4ft6, with mattress",price:300,img:"assets/bed12.webp",note:"Storage bed + mattress • 46″ headboard",order:"Luxury Divan Ottoman 46 inch — 4ft6 Double — With mattress",colour:"Silver"}
+ {title:"Single Deal",name:"Divan Bed — Single 3ft, with mattress",price:145,img:"RCIMG33",note:"Bed + mattress set • Free delivery",order:"Divan Bed — 3ft Single — With mattress",colour:"White"},
+ {title:"Double Deal",name:"Divan Bed — Double 4ft6, with mattress",price:175,img:"RCIMG0",note:"Bed + mattress set • Drawers available +£15 each",order:"Divan Bed — 4ft6 Double — With mattress",colour:"Grey"},
+ {title:"King Deal",name:"Gio Panel Bed — King 5ft, with mattress",price:230,img:"RCIMG1",note:"Panel bed + mattress • 43 colours • Free delivery",order:"Gio Panel Bed — 5ft King — With mattress",colour:"Pink"},
+ {title:"Ottoman Deal",name:"Divan Ottoman Storage Bed — Double 4ft6, with mattress",price:350,img:"RCIMG34",note:"Lift-up storage bed + mattress • Free delivery",order:"Divan Ottoman Storage Bed — 4ft6 Double — With mattress",colour:"Cream"}
 ];
 
 var state = {cat:"all", size:null, query:"", sort:"pop"};
+var BED_TYPES = ["Divan","Panel","Ottoman","Sleigh","Wingback","Ambassador","Luxury"];
+document.getElementById("bedTypeChips").innerHTML = '<span style="font-weight:800;color:var(--muted);font-size:.85rem">BED TYPES:</span>'
+  + BED_TYPES.map(function(t){return '<button class="tab" type="button" data-bedtype="'+t.toLowerCase()+'">'+t+'</button>';}).join("");
+document.getElementById("bedTypeChips").addEventListener("click",function(e){
+  var b=e.target.closest("[data-bedtype]"); if(!b)return;
+  state.cat="beds"; state.query=b.getAttribute("data-bedtype"); render();
+  document.getElementById("shop").scrollIntoView({behavior:"smooth"});
+});
 var chosen = {fabric:"Plush Velvet", colour:"Grey"};
 var orderBasePrice = null;
 
@@ -540,8 +832,9 @@ function toast(msg){var t=document.getElementById("toast");t.textContent=msg;t.c
 document.getElementById("dealGrid").innerHTML = DEALS.map(function(d,i){
   return '<article class="card"><div class="ph"><img src="'+d.img+'" alt="'+esc(d.name)+'" loading="lazy" data-zoom><span class="tag">'+d.title+'</span></div>'
   +'<div class="body"><h3>'+esc(d.name)+'</h3><p class="desc">'+esc(d.note)+'</p>'
-  +'<div class="price"><span class="now">'+money(d.price)+'</span><div class="sub">Cash on delivery — check before you pay</div></div>'
-  +'<div class="actions"><button class="btn btn-navy" type="button" data-deal="'+i+'">Order this deal</button>'
+  +'<div class="price"><div class="row"><span class="now">'+money(d.price)+'</span><span class="exact">Deal price</span></div><div class="sub">Cash on delivery — check before you pay</div></div>'
+  +'<div class="deliv"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>Free home delivery included</div>'
+  +'<div class="actions"><button class="btn btn-primary" type="button" data-deal="'+i+'">Order this deal</button>'
   +'<a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent("Hello Royal Cart, I want the "+d.title+": "+d.name+" for "+money(d.price)+". Please confirm delivery.")+'">WhatsApp</a></div>'
   +'</div></article>';
 }).join("");
@@ -549,7 +842,8 @@ document.getElementById("dealGrid").innerHTML = DEALS.map(function(d,i){
 var sizeBtns = document.getElementById("sizeButtons");
 sizeBtns.innerHTML = SIZES.map(function(s,i){
   var parts = s.split(" ");
-  return '<button type="button" class="sizebtn" data-size="'+i+'"><div class="ft">'+parts[0]+'</div><div class="nm">'+parts.slice(1).join(" ")+'</div></button>';
+  var from=["Beds from \u00a3110","Beds from \u00a3120","Beds from \u00a3120","Beds from \u00a3140","Beds from \u00a3240"][i];
+  return '<button type="button" class="sizebtn" data-size="'+i+'"><div class="ft">'+parts[0]+'</div><div class="nm">'+parts.slice(1).join(" ")+'</div><div class="from">'+from+'</div></button>';
 }).join("");
 var sizeFilter = document.getElementById("sizeFilter");
 SIZES.forEach(function(s,i){var o=document.createElement("option");o.value=i;o.textContent="Exact size: "+s;sizeFilter.appendChild(o);});
@@ -561,7 +855,7 @@ function productPriceAt(p,sizeIdx,withMatt){
 }
 function minPrice(p){
   var vals=[];
-  if(p.cat==="beds") p.bedPrices.forEach(function(x){vals.push(x[0]);});
+  if(p.cat==="beds") p.bedPrices.forEach(function(x){if(x[0]!=null)vals.push(x[0]);});
   else if(p.cat==="mattresses") p.prices.forEach(function(x){if(x!=null)vals.push(x);});
   else p.variants.forEach(function(v){if(v[1]!=null)vals.push(v[1]);});
   return vals.length?Math.min.apply(null,vals):null;
@@ -605,16 +899,33 @@ function cardHTML(p){
     colourHTML='<div><label for="col-'+p.id+'">Colour</label><select id="col-'+p.id+'" data-colour="'+p.id+'">'
       +p.colours.map(function(c){return '<option'+(c===chosen.colour?" selected":"")+'>'+c+'</option>';}).join("")+'</select></div>';
   }
-  var toggleHTML = p.cat==="beds"
-    ? '<div class="toggle" role="group" aria-label="With or without mattress"><button type="button" data-matt="0">Bed only</button><button type="button" data-matt="1" class="on">With mattress</button></div>' : "";
+  var toggleHTML = "";
+  var bedTableHTML = "", bedMetaHTML = "";
+  if(p.cat==="beds"){
+    var rows = SIZES.map(function(s,i){
+      if(state.size!=null && i!==state.size) return "";
+      var pr = p.bedPrices[i];
+      function cell(m){
+        var v = pr[m];
+        return '<td><button type="button" data-pricecell data-size-idx="'+i+'" data-matt="'+m+'" aria-label="'+esc(p.name)+' '+s+' '+(m?"with mattress":"bed only")+' '+(v!=null?money(v):"ask price")+'">'+(v!=null?money(v):"Ask us")+'</button></td>';
+      }
+      return '<tr data-row="'+i+'"><td class="sz">'+s+'</td>'+cell(0)+cell(1)+'</tr>';
+    }).join("");
+    bedTableHTML = '<table class="ptable"><thead><tr><th>Size</th><th>Bed only</th><th>With mattress</th></tr></thead><tbody>'+rows+'</tbody></table>'
+      + '<p class="bedmeta">Tap a price to choose that size. Colours: <a href="#colours">43-colour chart</a> — pick below.</p>';
+    bedMetaHTML = '<p class="bedmeta"><b>'+esc(p.storage)+'</b><br>Headboard: 54″ +£40 · 60″ +£60 · 66″ +£70 · 70″ +£100 (custom sizes need a deposit)<br>'
+      + 'Assembly +£'+p.assembly+' · Stairs £10 per floor</p>';
+  }
   return '<article class="card" data-card="'+p.id+'">'
-    +'<div class="ph"><img src="'+p.img+'" alt="'+esc(p.name)+'" loading="lazy" data-zoom><span class="tag'+(p.best?"":" navy")+'">'+esc(p.tag)+'</span></div>'
+    +'<div class="ph"><img src="'+p.img+'" alt="'+esc(p.name)+'" loading="lazy" data-zoom><span class="tag'+(p.best?"":" alt")+'">'+esc(p.tag)+'</span></div>'
     +'<div class="body"><h3>'+esc(p.name)+'</h3><p class="desc">'+esc(p.desc)+'</p>'
-    +'<div><label for="size-'+p.id+'">'+(p.cat==="beds"||p.cat==="mattresses"?"Exact size":"Model")+'</label>'
-    +'<select id="size-'+p.id+'" data-size-select="'+p.id+'"'+(state.size!=null&&(p.cat==="beds"||p.cat==="mattresses")?" disabled":"")+'>'+sizeOpts+'</select></div>'
-    +toggleHTML+colourHTML
-    +'<div class="price"><span class="now" data-price></span><span class="exact" data-exact style="display:none">Exact size price</span><div class="sub" data-price-sub></div></div>'
-    +'<div class="actions"><button class="btn btn-navy" type="button" data-order="'+p.id+'">Order</button>'
+    +(p.cat==="beds" ? bedTableHTML :
+      '<div><label for="size-'+p.id+'">'+(p.cat==="mattresses"?"Exact size":"Model")+'</label>'
+      +'<select id="size-'+p.id+'" data-size-select="'+p.id+'"'+(state.size!=null&&p.cat==="mattresses"?" disabled":"")+'>'+sizeOpts+'</select></div>')
+    +toggleHTML+colourHTML+bedMetaHTML
+    +'<div class="price"><div class="row"><span class="now" data-price></span><span class="exact" data-exact style="display:none">Exact size price</span></div><div class="sub" data-price-sub></div></div>'
+    +'<div class="deliv"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>Free home delivery \u00b7 Cash on delivery — check before you pay</div>'
+    +'<div class="actions"><button class="btn btn-primary" type="button" data-order="'+p.id+'">Order</button>'
     +'<button class="btn btn-wa" type="button" data-wa="'+p.id+'">WhatsApp</button></div>'
     +'</div></article>';
 }
@@ -623,11 +934,12 @@ function readCard(p,card){
   var colSel=card.querySelector("[data-colour]");
   var colour=colSel?colSel.value:"—";
   if(p.cat==="beds"){
-    var si=parseInt(sel.value,10);
-    var withMatt=card.querySelector("[data-matt].on").getAttribute("data-matt")==="1";
+    var si=parseInt(card.getAttribute("data-sel-size")||"2",10);
+    var withMatt=(card.getAttribute("data-sel-matt")||"1")==="1";
+    var pr=p.bedPrices[si];
     return {label:p.name+" — "+SIZES[si]+" — "+(withMatt?"With mattress":"Bed only"),
-      price:p.bedPrices[si][withMatt?1:0], colour:colour,
-      sub:(withMatt?"Bed + mattress set":"Bed only")+" • "+SIZES[si]+" • Free delivery"};
+      price:pr[withMatt?1:0], colour:colour,
+      sub:SIZES[si]+" • Bed only "+(pr[0]!=null?money(pr[0]):"ask us")+" • With mattress "+(pr[1]!=null?money(pr[1]):"ask us")+" • Free delivery"};
   }
   if(p.cat==="mattresses"){
     var mi=parseInt(sel.value,10);
@@ -639,6 +951,19 @@ function readCard(p,card){
     sub:(v[1]!=null?"Free delivery • Cash on delivery":"Message us for today’s exact price")};
 }
 function paintCard(p,card){
+  if(p.cat==="beds"){
+    if(!card.getAttribute("data-sel-size")){
+      card.setAttribute("data-sel-size",String(state.size!=null?state.size:2));
+      card.setAttribute("data-sel-matt","1");
+    }
+    var ss=card.getAttribute("data-sel-size"), sm=card.getAttribute("data-sel-matt");
+    card.querySelectorAll("[data-pricecell]").forEach(function(b){
+      b.classList.toggle("on",b.getAttribute("data-size-idx")===ss&&b.getAttribute("data-matt")===sm);
+    });
+    card.querySelectorAll("[data-row]").forEach(function(tr){
+      tr.classList.toggle("on",tr.getAttribute("data-row")===ss);
+    });
+  }
   var r=readCard(p,card);
   card.querySelector("[data-price]").textContent = r.price!=null?money(r.price):"Ask us";
   card.querySelector("[data-price-sub]").textContent = r.sub;
@@ -656,15 +981,13 @@ function render(){
   list.forEach(function(p){
     var card=grid.querySelector('[data-card="'+p.id+'"]');
     paintCard(p,card);
-    card.querySelector("[data-size-select]").addEventListener("change",function(){paintCard(p,card);});
-    var col=card.querySelector("[data-colour]");
-    if(col) col.addEventListener("change",function(){
-      if(p.cat==="beds"&&COLOUR_IMG[col.value]) card.querySelector(".ph img").src=COLOUR_IMG[col.value];
-    });
-    card.querySelectorAll("[data-matt]").forEach(function(b){
+    var sizeSel=card.querySelector("[data-size-select]");
+    if(sizeSel) sizeSel.addEventListener("change",function(){paintCard(p,card);});
+    card.querySelectorAll("[data-pricecell]").forEach(function(b){
       b.addEventListener("click",function(){
-        card.querySelectorAll("[data-matt]").forEach(function(x){x.classList.remove("on");});
-        b.classList.add("on");paintCard(p,card);
+        card.setAttribute("data-sel-size",b.getAttribute("data-size-idx"));
+        card.setAttribute("data-sel-matt",b.getAttribute("data-matt"));
+        paintCard(p,card);
       });
     });
     card.querySelector("[data-order]").addEventListener("click",function(){fillOrder(p,readCard(p,card));});
@@ -727,7 +1050,7 @@ function parseSearch(q){
   if(/mattress/.test(s)) cat="mattresses";
   else if(/wardrobe|chest|bedside|dressing|tv unit|study/.test(s)) cat="wardrobes";
   else if(/sofa/.test(s)) cat="sofas";
-  else if(/bed|ottoman|divan|ambassador|wingline|golden|gio|florida|hilton/.test(s)) cat="beds";
+  else if(/bed|ottoman|divan|ambassador|wingline|wingback|sleigh|panel|gio|florida|hilton|cube|arizona|oxford|luxury/.test(s)) cat="beds";
   var stop=["single","small","double","king","super","bed","beds","mattress","mattresses","size","sized","3ft","4ft","4ft6","5ft","6ft","ft","the","a","for","with","only","please"];
   var rest=s.split(/\s+/).filter(function(w){return w&&stop.indexOf(w)===-1;}).join(" ");
   if(cat!=="all") rest=rest.replace(/wardrobe|sofa/g,"").trim();
@@ -744,14 +1067,40 @@ document.getElementById("searchForm").addEventListener("submit",function(e){
   if(p.size!=null) toast("Showing exact size: "+SIZES[p.size]);
 });
 
-var GALLERY=[["bed5","Red velvet luxury bed"],["bed10","Steel blue crushed velvet"],["bed11","Pink velvet luxury bed"],
+var GALLERY102 = [["RCIMG35","Divan","Double 4ft6"],["RCIMG36","Divan","Double 4ft6"],["RCIMG0","Divan","Double 4ft6"],["RCIMG37","Divan","Single 3ft"],["RCIMG38","Panel","Single 3ft"],["RCIMG33","Panel","Single 3ft"],["RCIMG39","Panel","Single 3ft"],["RCIMG40","Divan","Single 3ft"],["RCIMG41","Divan","Double 4ft6"],["RCIMG42","Luxury","King 5ft"],["RCIMG43","Divan","King 5ft"],["RCIMG44","Divan","Double 4ft6"],["RCIMG45","Divan","Double 4ft6"],["RCIMG46","Divan","Single 3ft"],["RCIMG47","Sleigh","Single 3ft"],["RCIMG16","Sleigh","Single 3ft"],["RCIMG48","Divan","Single 3ft"],["RCIMG11","Panel","Single 3ft"],["RCIMG49","Divan","Single 3ft"],["RCIMG50","Ottoman","Double 4ft6"],["RCIMG51","Divan","Double 4ft6"],["RCIMG52","Panel","Single 3ft"],["RCIMG53","Divan","Double 4ft6"],["RCIMG54","Panel","Single 3ft"],["RCIMG55","Divan","Single 3ft"],["RCIMG56","Divan","Double 4ft6"],["RCIMG57","Panel","Single 3ft"],["RCIMG58","Wingback","Single 3ft"],["RCIMG59","Divan","Single 3ft"],["RCIMG60","Divan","Single 3ft"],["RCIMG61","Divan","Single 3ft"],["RCIMG62","Panel","Single 3ft"],["RCIMG63","Ottoman","Single 3ft"],["RCIMG34","Ottoman","Double 4ft6"],["RCIMG64","Divan","Single 3ft"],["RCIMG65","Divan","Single 3ft"],["RCIMG66","Divan","Double 4ft6"],["RCIMG12","Wingback","Small Double 4ft"],["RCIMG67","Divan","Single 3ft"],["RCIMG68","Divan","Small Double 4ft"],["RCIMG69","Panel","Single 3ft"],["RCIMG70","Panel","Single 3ft"],["RCIMG71","Divan","Single 3ft"],["RCIMG72","Divan","Single 3ft"],["RCIMG73","Divan","Single 3ft"],["RCIMG10","Panel","Double 4ft6"],["RCIMG74","Panel","Single 3ft"],["RCIMG75","Divan","Single 3ft"],["RCIMG19","Ottoman","Single 3ft"],["RCIMG76","Sleigh","Single 3ft"],["RCIMG77","Panel","Single 3ft"],["RCIMG78","Divan","Single 3ft"],["RCIMG79","Panel","Double 4ft6"],["RCIMG80","Divan","Single 3ft"],["RCIMG81","Sleigh","Single 3ft"],["RCIMG82","Divan","Single 3ft"],["RCIMG83","Divan","Single 3ft"],["RCIMG84","Divan","Single 3ft"],["RCIMG85","Divan","Single 3ft"],["RCIMG86","Divan","Single 3ft"],["RCIMG87","Divan","Double 4ft6"],["RCIMG88","Divan","Small Double 4ft"],["RCIMG89","Divan","Double 4ft6"],["RCIMG90","Divan","Single 3ft"],["RCIMG91","Panel","Single 3ft"],["RCIMG92","Panel","Double 4ft6"],["RCIMG14","Panel","Double 4ft6"],["RCIMG93","Divan","Single 3ft"],["RCIMG9","Panel","Single 3ft"],["RCIMG94","Panel","Single 3ft"],["RCIMG95","Divan","Double 4ft6"],["RCIMG96","Divan","Single 3ft"],["RCIMG97","Divan","Single 3ft"],["RCIMG98","Luxury","Single 3ft"],["RCIMG99","Divan","Single 3ft"],["RCIMG100","Ottoman","Single 3ft"],["RCIMG101","Divan","Small Double 4ft"],["RCIMG102","Divan","Single 3ft"],["RCIMG103","Divan","Single 3ft"],["RCIMG104","Divan","Single 3ft"],["RCIMG105","Divan","Single 3ft"],["RCIMG106","Divan","Double 4ft6"],["RCIMG107","Divan","Single 3ft"],["RCIMG108","Divan","King 5ft"],["RCIMG18","Wingback","King 5ft"],["RCIMG109","Luxury","King 5ft"],["RCIMG110","Divan","Small Double 4ft"],["RCIMG111","Divan","Single 3ft"],["RCIMG112","Divan","Single 3ft"],["RCIMG113","Panel","Single 3ft"],["RCIMG114","Divan","Single 3ft"],["RCIMG115","Divan","Double 4ft6"],["RCIMG116","Divan","Single 3ft"],["RCIMG117","Divan","Single 3ft"],["RCIMG118","Divan","Single 3ft"],["RCIMG15","Panel","Double 4ft6"],["RCIMG119","Divan","Double 4ft6"],["RCIMG120","Divan","Single 3ft"],["RCIMG121","Divan","Double 4ft6"],["RCIMG122","Divan","Single 3ft"],["RCIMG13","Wingback","Single 3ft"],["RCIMG1","Panel","Small Double 4ft"]];
+var USER_GALLERY=[["bed5","Red velvet luxury bed"],["bed10","Steel blue crushed velvet bed"],["bed11","Pink velvet luxury bed"],
 ["bed16","Cream velvet luxury bed"],["bed6","Blue divan with storage drawers"],["bed7","Royal blue tufted divan"],
 ["bed8","Grey diamond divan"],["bed12","Silver ottoman divan"],["bed13","Grey panel divan with drawer"],
 ["bed14","Beige divan bed"],["bed15","Grey divan with storage drawer"],["bed17","Teal divan bed"],
 ["bed18","Navy divan bed"],["bed19","Cream divan with drawers"],["bed20","Slate grey divan with drawer"],["bed9","Grey crushed velvet divan"]];
-document.getElementById("galleryGrid").innerHTML=GALLERY.map(function(g){
+document.getElementById("userGalleryGrid").innerHTML=USER_GALLERY.map(function(g){
   return '<figure><img src="assets/'+g[0]+'.webp" alt="'+esc(g[1])+'" loading="lazy" data-zoom><figcaption>'+esc(g[1])+'</figcaption></figure>';
 }).join("");
+var galleryFilter="All", galleryShown=24;
+var GALLERY_TYPES=["All","Divan","Panel","Ottoman","Sleigh","Wingback","Luxury","Ambassador"];
+var AMBASSADOR_PHOTOS=[["RCIMG20","Ambassador",""],["RCIMG21","Ambassador",""]];
+function paintGallery(){
+  document.getElementById("galleryTabs").innerHTML=GALLERY_TYPES.map(function(t){
+    var n=t==="All"?GALLERY102.length:t==="Ambassador"?AMBASSADOR_PHOTOS.length:GALLERY102.filter(function(g){return g[1]===t;}).length;
+    return '<button class="tab'+(t===galleryFilter?" on":"")+'" type="button" data-gtype="'+t+'">'+t+' ('+n+')</button>';
+  }).join("");
+  var list=galleryFilter==="Ambassador"?AMBASSADOR_PHOTOS:GALLERY102.filter(function(g){return galleryFilter==="All"||g[1]===galleryFilter;});
+  var show=list.slice(0,galleryShown);
+  document.getElementById("galleryGrid").innerHTML=show.map(function(g){
+    var cap=g[1]+" bed"+(g[2]?" — photo: "+g[2]:" — all sizes available");
+    return '<figure><img src="'+g[0]+'" alt="'+esc(cap)+'" loading="lazy" data-zoom><figcaption>'+esc(cap)+'</figcaption></figure>';
+  }).join("");
+  document.getElementById("galleryCount").textContent="Showing "+show.length+" of "+list.length+" photos"+(galleryFilter!=="All"?" — "+galleryFilter+" beds":"")+".";
+  var more=document.getElementById("galleryMore");
+  more.style.display=list.length>show.length?"":"none";
+  more.textContent="Show all "+list.length+" photos";
+}
+document.getElementById("galleryTabs").addEventListener("click",function(e){
+  var b=e.target.closest("[data-gtype]"); if(!b)return;
+  galleryFilter=b.getAttribute("data-gtype"); galleryShown=24; paintGallery();
+});
+document.getElementById("galleryMore").addEventListener("click",function(){galleryShown=999;paintGallery();});
+paintGallery();
 
 var FABRICS=["Crushed Velvet","Plush Velvet","Chenille","Naples","Leather"];
 var COLOURS=[["Grey","#8a8f98"],["Charcoal","#3a3f47"],["Black","#17181c"],["Cream","#efe6d4"],["Beige","#d9c6a5"],
@@ -785,28 +1134,30 @@ document.getElementById("swatchGrid").addEventListener("click",function(e){
 });
 
 var f={};
-["Name","Phone","Address","Postcode","Order","Colour","Fabric","Storage","Headboard","DeliveryDay","Notes","Company"].forEach(function(k){
+["Name","Phone","Address","Postcode","Order","Colour","Fabric","Storage","Headboard","Assembly","Stairs","DeliveryDay","Notes","Company"].forEach(function(k){
   f[k]=document.getElementById("f"+k);
 });
-function storageAdd(){
-  var o=f.Storage.options[f.Storage.selectedIndex];
+function selectAdd(sel){
+  var o=sel.options[sel.selectedIndex];
   return o?parseInt(o.getAttribute("data-add")||"0",10):0;
 }
+function storageAdd(){return selectAdd(f.Storage)+selectAdd(f.Headboard)+selectAdd(f.Assembly)+selectAdd(f.Stairs);}
 function paintTotal(){
   document.getElementById("orderTotal").textContent =
     orderBasePrice==null?"Ask us":money(orderBasePrice+storageAdd());
 }
-f.Storage.addEventListener("change",paintTotal);
+[f.Storage,f.Headboard,f.Assembly,f.Stairs].forEach(function(sel){sel.addEventListener("change",paintTotal);});
 function fillOrder(p,r){
   f.Order.value=r.label;
   orderBasePrice=r.price;
   if(p.cat==="mattresses"){
     f.Colour.value="—"; f.Fabric.value="— (mattress / wardrobe)";
-    f.Storage.value="—"; f.Headboard.value="— (mattress only)";
+    f.Storage.value="—"; f.Headboard.value="—"; f.Assembly.value="No assembly"; f.Stairs.value="No stairs";
   }else{
     f.Colour.value=(r.colour&&r.colour!=="—")?r.colour:chosen.colour;
     if(p.cat==="beds"){f.Fabric.value=chosen.fabric;f.Headboard.value="Standard headboard";}
     if(f.Storage.value==="—") f.Storage.value="No storage";
+    if(f.Headboard.value==="—") f.Headboard.value="Standard headboard";
   }
   paintTotal();
   document.getElementById("order").scrollIntoView({behavior:"smooth"});
@@ -817,7 +1168,7 @@ document.getElementById("dealGrid").addEventListener("click",function(e){
   var d=DEALS[parseInt(b.getAttribute("data-deal"),10)];
   f.Order.value=d.order; orderBasePrice=d.price;
   f.Colour.value=d.colour; f.Fabric.value=chosen.fabric;
-  f.Storage.value="No storage"; f.Headboard.value="Standard headboard";
+  f.Storage.value="No storage"; f.Headboard.value="Standard headboard"; f.Assembly.value="No assembly"; f.Stairs.value="No stairs";
   paintTotal();
   document.getElementById("order").scrollIntoView({behavior:"smooth"});
   toast(d.title+" added — "+money(d.price));
@@ -835,6 +1186,8 @@ function orderText(){
     "Fabric: "+f.Fabric.value,
     "Storage/Drawers: "+f.Storage.value,
     "Headboard: "+f.Headboard.value,
+    "Assembly: "+f.Assembly.value,
+    "Stairs: "+f.Stairs.value,
     "Price: "+total+" (free delivery, cash on delivery)",
     "Delivery day: "+f.DeliveryDay.value
   ];
@@ -892,9 +1245,37 @@ document.addEventListener("click",function(e){
 lightbox.addEventListener("click",function(){lightbox.classList.remove("show");});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"){lightbox.classList.remove("show");}});
 
+/* --- mobile menu --- */
+var menuBtn=document.getElementById("menuBtn"),mainNav=document.getElementById("mainNav");
+menuBtn.addEventListener("click",function(){
+  var open=mainNav.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded",open?"true":"false");
+  menuBtn.setAttribute("aria-label",open?"Close menu":"Open menu");
+});
+mainNav.addEventListener("click",function(e){
+  if(e.target.closest("a")){mainNav.classList.remove("open");menuBtn.setAttribute("aria-expanded","false");}
+});
+
 paintChosen();
 paintTotal();
 render();
+</script>
+<script src="assets/img0.js"></script>
+<script src="assets/img1.js"></script>
+<script src="assets/img2.js"></script>
+<script src="assets/img3.js"></script>
+<script src="assets/img4.js"></script>
+<script src="assets/img5.js"></script>
+<script src="assets/img6.js"></script>
+<script src="assets/img7.js"></script>
+<script src="assets/img8.js"></script>
+<script src="assets/img9.js"></script>
+<script src="assets/img10.js"></script>
+<script>
+(function(){function fix(){document.querySelectorAll('img').forEach(function(e){var m=(e.getAttribute('src')||'').match(/^RCIMG(\d+)$/);if(m&&window.RCIMG&&RCIMG[m[1]])e.src=RCIMG[m[1]];});
+document.querySelectorAll('[style]').forEach(function(e){var v=e.getAttribute('style');var m=v&&v.match(/RCIMG(\d+)/);if(m&&window.RCIMG&&RCIMG[m[1]])e.setAttribute('style',v.replace('RCIMG'+m[1],RCIMG[m[1]]));});}
+fix();document.addEventListener('DOMContentLoaded',fix);setInterval(fix,500);setTimeout(function(){},10000);
+new MutationObserver(fix).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['src','style']});})();
 </script>
 </body>
 </html>
