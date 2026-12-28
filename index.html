@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Royal Cart — Beds, Mattresses, Wardrobes &amp; Sofas | Free UK Delivery, Cash on Delivery</title>
 <meta name="description" content="Royal Cart UK furniture store. Beds from £110, bed + mattress deals from £145, mattresses, wardrobes and sofas. Free home delivery, cash on delivery — check your furniture before you pay. Order on WhatsApp +44 7310 300599.">
-<meta name="theme-color" content="#23272e">
+<meta name="theme-color" content="#faf3e7">
 <meta property="og:title" content="Royal Cart — UK Beds, Mattresses, Wardrobes & Sofas">
 <meta property="og:description" content="Free home delivery. Cash on delivery — check before you pay. Double bed + mattress £175, King Gio Panel £230, Ottoman double £350.">
 <meta property="og:type" content="website">
@@ -18,19 +18,19 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Marcellus&display=swap" rel="stylesheet">
 <style>
-/* Royal Cart — Grey Silver Premium. Light grey, silver, charcoal and white. */
+/* Royal Cart — Theme 1 Warm Cream + Walnut Brown (beds) combined with Theme 2 Soft Beige + Charcoal (mattresses). */
 :root{
   color-scheme:light;
-  --bg:#f4f5f7; --surface:#ffffff; --surface-2:#eceef1; --surface-3:#dde1e7;
-  --ink:#23272e; --muted:#5d6672; --line:#d8dde4;
-  --primary:#2b3038; --primary-2:#454d59; --on-primary:#ffffff;
-  --accent:#98a2af; --accent-2:#7e8a99; --on-accent:#1f242c; --accent-soft:#e8ebef; --accent-ink:#47525f;
-  --silver-1:#eef1f5; --silver-2:#ccd3dd; --silver-3:#a7b0bc;
-  --header-bg:rgba(255,255,255,.96); --announce-bg:#22262d; --announce-ink:#f2f4f7;
-  --order-bg:#262b33; --order-ink:#ffffff; --order-sub:#c6ced9;
-  --footer-bg:#1d2127; --footer-ink:#c3cad4;
+  --bg:#faf5ec; --surface:#fffdf8; --surface-2:#f3e9da; --surface-3:#e7d9c4;
+  --ink:#33241a; --muted:#726052; --line:#e3d4bf;
+  --primary:#5a3a26; --primary-2:#75502f; --on-primary:#ffffff;
+  --accent:#b07a45; --accent-2:#96653a; --on-accent:#2e2118; --accent-soft:#f1e4d0; --accent-ink:#7a4a22;
+  --tan-1:#f7efe1; --tan-2:#dcc7a8; --tan-3:#c2a077;
+  --header-bg:rgba(255,250,241,.96); --announce-bg:#2e2118; --announce-ink:#faf0df;
+  --order-bg:#3a2a1e; --order-ink:#ffffff; --order-sub:#e0cdb2;
+  --footer-bg:#241a13; --footer-ink:#d8c6ae;
   --radius:14px; --radius-sm:10px;
-  --shadow:0 18px 44px rgba(35,40,50,.16); --shadow-sm:0 3px 14px rgba(35,40,50,.08);
+  --shadow:0 18px 44px rgba(62,42,26,.16); --shadow-sm:0 3px 14px rgba(62,42,26,.08);
   --serif:"Marcellus",Georgia,"Times New Roman",serif;
   --sans:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
 }
@@ -45,7 +45,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--ink);line-height:1
 
 /* announcement */
 .announce{background:var(--announce-bg);color:var(--announce-ink);text-align:center;font-size:.84rem;font-weight:600;letter-spacing:.02em;padding:9px 14px}
-.announce b{color:#d7dee8}
+.announce b{color:#f0d9b5}
 
 /* header */
 header.site{position:sticky;top:0;z-index:50;background:var(--header-bg);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -65,7 +65,7 @@ header.site{position:sticky;top:0;z-index:50;background:var(--header-bg);backdro
 .btn:active{transform:translateY(1px)}
 .btn-wa{background:var(--accent);color:var(--on-accent)}.btn-wa:hover{background:var(--accent-2);color:var(--on-accent)}
 .btn-primary{background:var(--primary);color:var(--on-primary)}.btn-primary:hover{background:var(--primary-2)}
-.btn-silver{background:var(--accent);color:var(--on-accent)}
+.btn-tan{background:var(--accent);color:var(--on-accent)}
 .btn-outline{background:transparent;color:var(--ink);border-color:var(--line)}.btn-outline:hover{border-color:var(--accent)}
 .menu-btn{display:none;width:48px;height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);cursor:pointer;place-items:center;flex:none}
 .menu-btn svg{stroke:var(--ink)}
@@ -117,10 +117,10 @@ nav.cats a.hot{color:var(--accent-ink)}
 .cat-tile img{width:100%;aspect-ratio:4/3.4;object-fit:cover;transition:transform .45s ease}
 .cat-tile:hover img{transform:scale(1.05)}
 .cat-tile .cap{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 16px;color:#fff;
-  background:linear-gradient(180deg,transparent,rgba(24,28,34,.86))}
+  background:linear-gradient(180deg,transparent,rgba(46,32,21,.88))}
 .cat-tile .cap b{font-family:var(--serif);font-weight:400;font-size:1.45rem;display:block;line-height:1.1}
-.cat-tile .cap span{font-size:.88rem;color:#e8e2d2}
-.cat-tile .cap span b{display:inline;font-family:var(--sans);font-size:.88rem;font-weight:800;color:#dde3eb}
+.cat-tile .cap span{font-size:.88rem;color:#f3e6cf}
+.cat-tile .cap span b{display:inline;font-family:var(--sans);font-size:.88rem;font-weight:800;color:#f3e2c4}
 
 /* sections */
 section{padding:56px 0 6px}
@@ -245,13 +245,13 @@ form.order{display:grid;grid-template-columns:1fr 1fr;gap:15px}
 .field label{font-weight:700;font-size:.88rem;color:var(--order-ink)}
 .totalbar{grid-column:1/-1;background:rgba(127,127,127,.14);border:1px solid var(--line);border-radius:var(--radius-sm);
   padding:17px 19px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
-.totalbar .amt{font-family:var(--serif);font-size:2rem;color:#e6ecf4}
+.totalbar .amt{font-family:var(--serif);font-size:2rem;color:#f7e8cf}
 .order-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:11px;margin-top:6px}
 
 /* footer */
 footer{margin-top:70px;background:var(--footer-bg);color:var(--footer-ink);padding:52px 0 130px}
 footer h3{color:#fff;font-size:1.45rem;margin-bottom:12px}
-footer a{color:#e2e8f0}
+footer a{color:#f0dfc2}
 .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
 footer ul{list-style:none;padding:0;margin:0}
 footer li{margin:8px 0}
@@ -267,49 +267,49 @@ footer li a:hover{color:#ffffff}
 .stickybar{position:fixed;left:0;right:0;bottom:0;z-index:55;background:var(--header-bg);backdrop-filter:blur(10px);
   border-top:1px solid var(--line);padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));display:none;gap:10px}
 .stickybar .btn{flex:1}
-.lightbox{position:fixed;inset:0;background:rgba(20,23,28,.94);z-index:100;display:none;place-items:center;padding:20px}
+.lightbox{position:fixed;inset:0;background:rgba(30,21,15,.94);z-index:100;display:none;place-items:center;padding:20px}
 .lightbox.show{display:grid}
 .lightbox img{max-height:86vh;border-radius:16px}
 .lightbox button{position:absolute;top:18px;right:18px;background:#fff;border:0;width:48px;height:48px;border-radius:50%;
-  font-size:1.35rem;cursor:pointer;font-weight:800;color:#111}
+  font-size:1.35rem;cursor:pointer;font-weight:800;color:#2e2118}
 .toast{position:fixed;left:50%;transform:translateX(-50%) translateY(20px);
   bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:var(--primary);color:var(--on-primary);
   padding:14px 22px;border-radius:999px;font-weight:700;z-index:110;opacity:0;pointer-events:none;transition:.25s;max-width:92vw;text-align:center;box-shadow:var(--shadow)}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
 
-/* Grey Silver Premium refinements */
+/* Warm cream + walnut refinements */
 .announce{letter-spacing:.04em}
-.logo .crown{background:linear-gradient(145deg,#3a414c,#20242b);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),var(--shadow-sm)}
-.hero{background:linear-gradient(160deg,#e9edf2 0%,#f7f8fa 52%,#e2e7ee 100%)}
-.hero-img::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1.5px solid var(--silver-3);border-radius:calc(var(--radius) + 8px);pointer-events:none}
-.hero-img>img{position:relative;z-index:1;border:1px solid var(--silver-2)}
-.hero-flag,.card .tag{background:linear-gradient(135deg,var(--silver-2),var(--silver-3));color:var(--on-accent);box-shadow:0 4px 14px rgba(35,40,50,.18)}
+.logo .crown{background:linear-gradient(145deg,#6b452a,#2e2118);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),var(--shadow-sm)}
+.hero{background:linear-gradient(160deg,#f6ecdb 0%,#fffaf1 52%,#eee0c9 100%)}
+.hero-img::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1.5px solid var(--tan-3);border-radius:calc(var(--radius) + 8px);pointer-events:none}
+.hero-img>img{position:relative;z-index:1;border:1px solid var(--tan-2)}
+.hero-flag,.card .tag{background:linear-gradient(135deg,var(--tan-2),var(--tan-3));color:var(--on-accent);box-shadow:0 4px 14px rgba(62,42,26,.18)}
 .hero-card{border:1px solid var(--line);z-index:2}
-.btn-wa{background:linear-gradient(135deg,#c9d1dc,#9aa5b3);color:var(--on-accent);box-shadow:inset 0 1px 0 rgba(255,255,255,.65)}
-.btn-wa:hover{background:linear-gradient(135deg,#b7c1cd,#8793a2);color:var(--on-accent)}
-.btn-primary{background:linear-gradient(145deg,#363d47,#23272e)}
-.btn-primary:hover{background:linear-gradient(145deg,#454d59,#2b3038)}
-.wa-float{background:linear-gradient(135deg,#c9d1dc,#9aa5b3);color:var(--on-accent)}
-.card{border-color:#dde2e9}
-.card:hover{border-color:var(--silver-3)}
-.card .ph{background:var(--silver-1)}
+.btn-wa{background:linear-gradient(135deg,#e8d3ae,#c99a5b);color:var(--on-accent);box-shadow:inset 0 1px 0 rgba(255,255,255,.65)}
+.btn-wa:hover{background:linear-gradient(135deg,#d9b98a,#a9743f);color:var(--on-accent)}
+.btn-primary{background:linear-gradient(145deg,#5f4028,#33241a)}
+.btn-primary:hover{background:linear-gradient(145deg,#75502f,#5a3a26)}
+.wa-float{background:linear-gradient(135deg,#e8d3ae,#c99a5b);color:var(--on-accent)}
+.card{border-color:#e6d5ba}
+.card:hover{border-color:var(--tan-3)}
+.card .ph{background:var(--tan-1)}
 .trustrow{box-shadow:var(--shadow-sm)}
-.trustrow .ic{background:linear-gradient(145deg,var(--silver-1),var(--surface-3))}
+.trustrow .ic{background:linear-gradient(145deg,var(--tan-1),var(--surface-3))}
 .trustrow .ic svg{stroke:var(--accent-ink)}
-.cat-tile{border:1px solid var(--silver-2)}
+.cat-tile{border:1px solid var(--tan-2)}
 .sizebtn.on{background:linear-gradient(160deg,#ffffff,var(--accent-soft))}
 .filters .tab.on{background:var(--primary);border-color:var(--primary)}
 .fabrics button.on{background:var(--primary);border-color:var(--primary);color:#fff}
-.swatch.on{border-color:var(--primary);box-shadow:0 0 0 2px var(--silver-2)}
+.swatch.on{border-color:var(--primary);box-shadow:0 0 0 2px var(--tan-2)}
 .panel{background:linear-gradient(165deg,#ffffff,var(--surface-2))}
-.orderwrap{background:linear-gradient(155deg,#313842,#20242b);border-color:#454d59;box-shadow:var(--shadow)}
-.orderwrap .eyebrow{color:#c9d1dc}
-.orderwrap .eyebrow::before{background:var(--silver-3)}
+.orderwrap{background:linear-gradient(155deg,#4a3220,#2e2118);border-color:#75502f;box-shadow:var(--shadow)}
+.orderwrap .eyebrow{color:#e8d3ae}
+.orderwrap .eyebrow::before{background:var(--tan-3)}
 footer h3{color:#ffffff}
-.steps li::before{background:linear-gradient(145deg,#454d59,#23272e)}
-.price .exact{background:var(--silver-1);border-color:var(--silver-3);color:var(--accent-ink)}
-.exact-banner{background:var(--silver-1);border-color:var(--silver-3)}
+.steps li::before{background:linear-gradient(145deg,#75502f,#33241a)}
+.price .exact{background:var(--tan-1);border-color:var(--tan-3);color:var(--accent-ink)}
+.exact-banner{background:var(--tan-1);border-color:var(--tan-3)}
 
 /* bed listings: separate type, every size, two prices */
 .bedtypes{display:flex;flex-wrap:wrap;gap:7px}
@@ -380,6 +380,578 @@ footer h3{color:#ffffff}
   .deal-chips{margin-bottom:18px;gap:8px}
   .deal-chips a{padding:8px 14px}
 }
+/* ===== Warm Cream + Walnut / Soft Beige + Charcoal redesign ===== */
+:root{--bg:#faf3e7;--radius:18px;--radius-sm:12px;--shadow:0 24px 54px rgba(62,42,26,.20);--shadow-sm:0 6px 22px rgba(62,42,26,.09)}
+body{background:linear-gradient(180deg,#faf3e7,#fffaf1 340px,#faf3e7)}
+section{scroll-margin-top:118px}
+:focus-visible{outline:3px solid #b07a45;outline-offset:2px}
+.announce{background:linear-gradient(90deg,#211710,#3d2a1c 50%,#211710);border-bottom:2px solid #c9a06b;font-size:.86rem;padding:10px 14px}
+header.site{box-shadow:0 8px 28px rgba(62,42,26,.10)}
+.logo .crown{border-radius:14px;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 18px rgba(62,42,26,.25)}
+.logo .name{letter-spacing:.01em}
+.searchbox{border-color:#e0c9a3;box-shadow:inset 0 1px 3px rgba(62,42,26,.06)}
+nav.cats a{border-radius:999px}
+nav.cats a:hover{background:#33241a;color:#fff}
+.btn{box-shadow:0 8px 20px rgba(62,42,26,.14)}
+.btn-outline{box-shadow:none;background:#fff}
+.hero{background:radial-gradient(900px 480px at 88% -10%,#7a5230 0%,transparent 55%),radial-gradient(700px 420px at -10% 110%,#5a3d26 0%,transparent 55%),linear-gradient(150deg,#241812 0%,#3d2a1c 58%,#2e2015 100%);border-bottom:3px solid #c9a06b;color:#f7ecd9}
+.hero-in{padding-top:64px;padding-bottom:78px;gap:52px}
+.hero .eyebrow{color:#e8d3ae}
+.hero .eyebrow::before{background:linear-gradient(90deg,#f3e2c4,#b07a45);height:3px;border-radius:3px}
+.hero h1{color:#fff;font-size:clamp(2.6rem,5.4vw,4.35rem);line-height:1.05}
+.hero h1 em{background:linear-gradient(92deg,#fff7ea,#c9a06b 60%,#f0dfc2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:#e8d3ae;font-size:1.16rem}
+.deal-chips a{background:rgba(255,255,255,.07);border-color:rgba(232,211,174,.45);color:#f7ecd9;backdrop-filter:blur(4px)}
+.deal-chips a:hover{border-color:#f3e2c4;background:rgba(255,255,255,.14)}
+.deal-chips a b{color:#fff}
+.hero .btn-primary{background:linear-gradient(145deg,#fff7ea,#e0c9a3);color:#2e2015}
+.hero .btn-primary:hover{background:linear-gradient(145deg,#fff,#f0d9b5);color:#2e2015}
+.hero-note{color:#c9a06b}.hero-note b{color:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;padding-top:22px;border-top:1px solid rgba(232,211,174,.28);color:#c9a06b;font-size:.92rem}
+.hero-stats b{font-family:var(--serif);font-size:1.5rem;color:#fff;font-weight:400;margin-right:5px}
+.hero-img>img{border-radius:24px;border:1px solid rgba(247,232,207,.5);box-shadow:0 34px 70px rgba(0,0,0,.45)}
+.hero-img::after{border-color:rgba(232,211,174,.55);border-radius:24px}
+.hero-flag{background:linear-gradient(135deg,#fff7ea,#c9a06b)}
+.hero-card{border-radius:16px;box-shadow:0 20px 44px rgba(0,0,0,.35)}
+.trustrow{margin-top:-38px;position:relative;z-index:3;border-radius:18px;box-shadow:0 20px 44px rgba(62,42,26,.16)}
+.trustrow .t{padding:22px}
+.sec-head h2{font-size:clamp(2rem,3.8vw,2.85rem)}
+.sec-head{border-bottom:2px solid #e3d0ae;padding-bottom:20px}
+.cat-tile{border-radius:18px;box-shadow:0 14px 34px rgba(62,42,26,.16)}
+.cat-tile img{aspect-ratio:4/3.9}
+.cat-tile .cap{padding:52px 20px 18px;background:linear-gradient(180deg,transparent,rgba(36,24,16,.93))}
+.cat-tile .cap b{font-size:1.65rem}
+.card{border-radius:18px;border-color:#e3d0ae}
+.card:hover{transform:translateY(-5px);border-color:#b07a45}
+.card .ph{overflow:hidden}
+.card .ph img{transition:transform .5s ease}
+.card:hover .ph img{transform:scale(1.045)}
+.card h3{font-size:1.32rem}
+.card .body{padding:21px}
+.price .now{font-size:2.3rem}
+.ptable button{border-radius:10px}
+.ptable button.on{background:linear-gradient(145deg,#5f4028,#2e2118);color:#fff;border-color:#2e2118;box-shadow:0 5px 14px rgba(62,42,26,.28)}
+.ptable tr.on td{background:#f7ecd9}
+.sizebtn{border-radius:18px;box-shadow:var(--shadow-sm)}
+.sizebtn .ft{font-size:2.25rem}
+.sizebtn.on{background:linear-gradient(155deg,#5f4028,#2e2118);color:#fff;border-color:#2e2118;box-shadow:0 16px 34px rgba(62,42,26,.28)}
+.sizebtn.on .ft{color:#fff}.sizebtn.on .nm{color:#e8d3ae}.sizebtn.on .from{color:#f3e2c4}
+.filters .tab{box-shadow:0 3px 10px rgba(62,42,26,.06)}
+.filters .tab.on{background:linear-gradient(145deg,#5f4028,#2e2118)}
+.gallery img,.stock img{border-radius:14px;box-shadow:var(--shadow-sm);transition:transform .35s ease}
+.gallery figure:hover img,.stock img:hover{transform:translateY(-3px)}
+.swatch{border-radius:12px}
+.panel{border-radius:20px;box-shadow:var(--shadow-sm)}
+details.faq{border-radius:14px}
+.orderwrap{border-radius:24px;border:1px solid #8a6a4a;box-shadow:0 30px 64px rgba(62,42,26,.30)}
+.totalbar{background:rgba(247,232,207,.10);border-color:rgba(232,211,174,.4)}
+footer{border-top:3px solid #c9a06b}
+.stickybar{background:rgba(36,24,16,.97);border-top:2px solid #c9a06b}
+.stickybar .btn-primary{background:linear-gradient(145deg,#fff7ea,#e0c9a3);color:#2e2015}
+@media(max-width:900px){
+  section{scroll-margin-top:150px}
+  /* Sticky order bar waits until the hero buttons have scrolled clear, so it never covers them */
+  .stickybar{transform:translateY(110%);transition:transform .3s ease}
+  .stickybar.show{transform:translateY(0)}
+  .hero-in{padding-top:34px;padding-bottom:56px;gap:34px}
+  .hero h1{font-size:2.35rem}
+  .hero-stats{gap:8px 18px;margin-top:20px;padding-top:16px}
+  .hero-stats b{font-size:1.25rem}
+  .trustrow{margin-top:-30px}
+  .wa-float{display:none}
+  .grid{grid-template-columns:1fr}
+  .card .actions .btn{min-height:52px}
+}
+@media(max-width:520px){
+  .hero h1{font-size:2.1rem}
+  .hero-cta .btn{flex:1;padding:15px 14px}
+  .deal-chips a{font-size:.88rem}
+  .cat-tile img{aspect-ratio:4/4.4}
+  .gallery{grid-template-columns:1fr 1fr;gap:10px}
+  .swatches{grid-template-columns:repeat(auto-fill,minmax(92px,1fr))}
+}
+
+/* ===== Dual theme: beds = warm cream + walnut · mattresses = soft beige + charcoal ===== */
+:root{
+  --walnut:#5a3a26; --walnut-deep:#33241a; --walnut-mid:#75502f; --caramel:#b07a45; --caramel-dark:#7a4a22;
+  --cream:#faf5ec; --cream-2:#f3e9da;
+  --m-bg:#ece3d6; --m-surface:#f6f0e6; --m-ink:#2c2c30; --m-muted:#5f5f63; --m-line:#d5c9b8;
+  --m-charcoal:#333338; --m-charcoal-deep:#232327; --m-beige:#e3d9ca;
+}
+body{background:linear-gradient(180deg,#f6ecdb,#faf5ec 360px,#f7efe1)}
+::selection{background:#e0c9a3;color:#33241a}
+:focus-visible{outline-color:var(--caramel)}
+.announce{background:linear-gradient(90deg,#211710,#3d2a1c 50%,#211710);border-bottom-color:var(--caramel)}
+header.site{background:rgba(255,250,241,.97)}
+.logo .name{color:var(--walnut-deep)}
+.logo .tag{color:var(--caramel-dark)}
+.logo .crown{background:linear-gradient(145deg,#75502f,#33241a)}
+.searchbox{border-color:#dcc7a8;background:#fffdf8}
+.searchbox button{background:var(--walnut)}
+.searchbox button:hover{background:var(--walnut-mid)}
+nav.cats a:hover{background:var(--walnut);color:#fff7ea}
+nav.cats a.hot{color:var(--caramel-dark)}
+.btn-primary{background:linear-gradient(145deg,#6b452a,#4a2e1c);color:#fff7ea}
+.btn-primary:hover{background:linear-gradient(145deg,#7d5334,#5a3a26);color:#fff7ea}
+.btn-wa{background:linear-gradient(135deg,#ecd3a4,#c99a5b);color:#332211;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 8px 20px rgba(62,42,26,.16)}
+.btn-wa:hover{background:linear-gradient(135deg,#e3c48d,#b98747);color:#332211}
+.btn-outline{background:#fffdf8;border-color:#dcc7a8;color:var(--walnut-deep)}
+.btn-outline:hover{border-color:var(--caramel);color:var(--caramel-dark)}
+.hero{background:radial-gradient(900px 480px at 88% -10%,#7a5230 0%,transparent 55%),radial-gradient(700px 420px at -10% 110%,#5a3d26 0%,transparent 55%),linear-gradient(150deg,#241812 0%,#3d2a1c 58%,#2e2015 100%);border-bottom:3px solid var(--caramel);color:#faf0df}
+.hero .eyebrow{color:#e8d3ae}
+.hero h1 em{background:linear-gradient(92deg,#fff7ea,#e0c9a3 60%,#f3e2c4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:#ecdcc0}
+.deal-chips a{background:rgba(255,247,234,.09);border-color:rgba(232,211,174,.5);color:#faf0df}
+.deal-chips a:hover{border-color:#fff7ea;background:rgba(255,247,234,.16)}
+.hero .btn-primary{background:linear-gradient(145deg,#fff7ea,#e6cfa8);color:#33241a}
+.hero .btn-primary:hover{background:linear-gradient(145deg,#ffffff,#f0d9b5);color:#33241a}
+.hero-note{color:#dcc7a8}.hero-note b{color:#fff7ea}
+.hero-stats{border-top-color:rgba(232,211,174,.32);color:#dcc7a8}
+.hero-flag{background:linear-gradient(135deg,#8a5a33,#5a3a26);color:#fff7ea}
+.hero-card{background:#fffaf1;color:var(--walnut-deep)}
+.hero-card .big{color:var(--walnut)}
+.trustrow{background:#fffdf8;border-color:#e3d4bf}
+.trustrow .ic{background:linear-gradient(145deg,#f7efe1,#eee0c9)}
+.trustrow .ic svg{stroke:var(--caramel-dark)}
+.sec-head{border-bottom-color:#e3d4bf}
+.eyebrow{color:var(--caramel-dark)}
+.eyebrow::before{background:var(--caramel)}
+
+/* category tiles carry their theme */
+.cat-tile{border-color:#e3d4bf}
+.cat-tile.tile-beds .cap{background:linear-gradient(180deg,transparent,rgba(46,32,21,.93))}
+.cat-tile.tile-mattresses{border-color:var(--m-line)}
+.cat-tile.tile-mattresses .cap{background:linear-gradient(180deg,transparent,rgba(35,35,39,.94))}
+.cat-tile.tile-mattresses .cap span{color:#e9e1d3}
+.cat-tile.tile-wardrobes .cap{background:linear-gradient(180deg,transparent,rgba(58,42,30,.93))}
+.cat-tile.tile-sofas .cap{background:linear-gradient(180deg,transparent,rgba(43,38,34,.93))}
+
+/* bed cards — warm cream + walnut */
+.card[data-cat="beds"]{background:#fffaf1;border-color:#e6d5ba}
+.card[data-cat="beds"]:hover{border-color:var(--caramel)}
+.card[data-cat="beds"] .ph{background:#f3e9da}
+.card[data-cat="beds"] .tag{background:linear-gradient(135deg,#7d5334,#4a2e1c);color:#fff7ea}
+.card[data-cat="beds"] .tag.alt{background:#f1e4d0;color:var(--caramel-dark);border:1px solid #dcc7a8}
+.card[data-cat="beds"] h3{color:var(--walnut-deep)}
+.card[data-cat="beds"] .price .now{color:var(--walnut)}
+.card[data-cat="beds"] .ptable button{background:#f7efe1;border-color:#e3d4bf;color:var(--walnut-deep)}
+.card[data-cat="beds"] .ptable button:hover{border-color:var(--caramel)}
+.card[data-cat="beds"] .ptable button.on{background:linear-gradient(145deg,#6b452a,#4a2e1c);color:#fff7ea;border-color:#4a2e1c}
+.card[data-cat="beds"] .ptable tr.on td{background:#f7ecd9}
+.card[data-cat="beds"] select{border-color:#e3d4bf;background:#fffdf8}
+.card[data-cat="beds"] .price{border-top-color:#e3d4bf}
+
+/* mattress cards — soft beige + charcoal */
+.card[data-cat="mattresses"]{background:var(--m-surface);border-color:var(--m-line);color:var(--m-ink)}
+.card[data-cat="mattresses"]:hover{border-color:#a89a86;box-shadow:0 24px 54px rgba(44,44,48,.18)}
+.card[data-cat="mattresses"] .ph{background:var(--m-bg)}
+.card[data-cat="mattresses"] .tag,.card[data-cat="mattresses"] .tag.alt{background:linear-gradient(135deg,#45454c,#232327);color:#f3ead9}
+.card[data-cat="mattresses"] h3{color:var(--m-charcoal-deep)}
+.card[data-cat="mattresses"] .desc,.card[data-cat="mattresses"] .price .sub,.card[data-cat="mattresses"] .deliv{color:var(--m-muted)}
+.card[data-cat="mattresses"] .deliv svg{stroke:var(--m-charcoal)}
+.card[data-cat="mattresses"] label{color:var(--m-muted)}
+.card[data-cat="mattresses"] select{border-color:var(--m-line);background:#fffdf9;color:var(--m-ink)}
+.card[data-cat="mattresses"] select:focus{border-color:var(--m-charcoal);box-shadow:0 0 0 3px var(--m-beige)}
+.card[data-cat="mattresses"] .price{border-top-color:var(--m-line)}
+.card[data-cat="mattresses"] .price .now{color:var(--m-charcoal-deep)}
+.card[data-cat="mattresses"] .price .exact{background:var(--m-beige);border-color:#bfb09a;color:var(--m-charcoal-deep)}
+.card[data-cat="mattresses"] .btn-primary{background:linear-gradient(145deg,#45454c,#232327);color:#f7f0e2}
+.card[data-cat="mattresses"] .btn-primary:hover{background:linear-gradient(145deg,#55555e,#333338);color:#ffffff}
+.card[data-cat="mattresses"] .btn-wa{background:linear-gradient(135deg,#efe6d6,#d8cbb6);color:var(--m-charcoal-deep);border:1px solid #c9bba4}
+.card[data-cat="mattresses"] .btn-wa:hover{background:linear-gradient(135deg,#e7dcc8,#cbbc9f);color:var(--m-charcoal-deep)}
+
+/* wardrobes + sofas — warm neutral between the two themes */
+.card[data-cat="wardrobes"],.card[data-cat="sofas"]{background:#fffbf4;border-color:#e0d2ba}
+.card[data-cat="wardrobes"] .tag,.card[data-cat="sofas"] .tag{background:linear-gradient(135deg,#6e5138,#463324);color:#fff7ea}
+.card[data-cat="sofas"] .tag{background:linear-gradient(135deg,#4c443c,#2f2a26)}
+
+/* filters + sizes */
+.filters .tab{background:#fffdf8;border-color:#e3d4bf;color:var(--walnut-deep)}
+.filters .tab:hover{border-color:var(--caramel)}
+.filters .tab.on{background:linear-gradient(145deg,#6b452a,#4a2e1c);border-color:#4a2e1c;color:#fff7ea}
+#catTabs .tab[data-cat="mattresses"].on{background:linear-gradient(145deg,#45454c,#232327);border-color:#232327;color:#f7f0e2}
+#catTabs .tab[data-cat="mattresses"]:hover{border-color:#a89a86}
+.filters select{border-color:#e3d4bf;background:#fffdf8}
+.sizebtn{background:#fffdf8;border-color:#e3d4bf}
+.sizebtn:hover{border-color:var(--caramel)}
+.sizebtn .ft{color:var(--walnut)}
+.sizebtn .from{color:var(--caramel-dark)}
+.sizebtn.on{background:linear-gradient(155deg,#6b452a,#3d2a1c);border-color:#3d2a1c}
+.sizebtn.on .ft{color:#fff7ea}.sizebtn.on .nm{color:#ecdcc0}.sizebtn.on .from{color:#f0d9b5}
+.exact-banner{background:#f7ecd9;border-color:#dcc7a8;color:var(--walnut-deep)}
+.exact-banner button{background:var(--walnut);color:#fff7ea}
+.extras span{background:#f7efe1;border-color:#e3d4bf;color:var(--walnut-deep)}
+
+/* mattress stock band — soft beige + charcoal */
+#stock{background:linear-gradient(180deg,#f1e9db,#ece3d6);border-top:1px solid var(--m-line);border-bottom:1px solid var(--m-line);padding-bottom:56px;margin-top:56px}
+#stock .sec-head{border-bottom-color:#d5c9b8}
+#stock h2{color:var(--m-charcoal-deep)}
+#stock .eyebrow{color:#55555e}
+#stock .eyebrow::before{background:var(--m-charcoal)}
+#stock .sec-head p{color:var(--m-muted)}
+#stock .stock img{border:1px solid #cfc2ae;box-shadow:0 10px 26px rgba(44,44,48,.14)}
+
+/* colours, delivery, faq */
+.fabrics button{background:#fffdf8;border-color:#e3d4bf;color:var(--walnut-deep)}
+.fabrics button.on{background:var(--walnut);border-color:var(--walnut);color:#fff7ea}
+.swatch{background:#fffdf8;border-color:#e3d4bf}
+.swatch:hover{border-color:var(--caramel)}
+.swatch.on{border-color:var(--walnut);box-shadow:0 0 0 2px #dcc7a8}
+.chosen{background:#f7ecd9;border-color:#e3d4bf;color:var(--walnut-deep)}
+.panel{background:linear-gradient(165deg,#fffdf8,#f6ecdb);border-color:#e3d4bf}
+.areas span{background:#fffdf8;border-color:#e3d4bf;color:var(--walnut-deep)}
+.steps li{border-bottom-color:#e3d4bf}
+.steps li::before{background:linear-gradient(145deg,#75502f,#3d2a1c);color:#fff7ea}
+details.faq{background:#fffdf8;border-color:#e3d4bf}
+.gallery img{border:1px solid #e6d5ba}
+
+/* order + footer + sticky */
+.orderwrap{background:linear-gradient(155deg,#4a3220,#2e2015);border-color:#75502f;color:#faf0df}
+.orderwrap h2{color:#fff7ea}
+.orderwrap .sub{color:#e0cdb2}
+.orderwrap .eyebrow{color:#e8d3ae}
+.orderwrap .eyebrow::before{background:var(--caramel)}
+.orderwrap .field label{color:#faf0df}
+.orderwrap .field select,.orderwrap .field input{background:#fffdf8;border-color:#dcc7a8;color:#33241a}
+.totalbar{background:rgba(247,232,207,.10);border-color:rgba(232,211,174,.45)}
+.totalbar .amt{color:#f7e8cf}
+footer{background:#241a13;border-top:3px solid var(--caramel);color:#d8c6ae}
+footer h3{color:#fff7ea}
+footer a{color:#f0dfc2}
+footer li a{color:#d8c6ae}
+.stickybar{background:rgba(36,24,16,.97);border-top:2px solid var(--caramel)}
+.stickybar .btn-primary{background:linear-gradient(145deg,#fff7ea,#e6cfa8);color:#33241a}
+.wa-float{background:linear-gradient(135deg,#ecd3a4,#c99a5b);color:#332211}
+.toast{background:var(--walnut-deep);color:#fff7ea}
+.lightbox{background:rgba(30,21,15,.94)}
+
+/* phone-first tap targets */
+@media(max-width:900px){
+  .ptable button{min-height:44px;padding:9px 11px}
+  .filters .tab{min-height:46px}
+  #stock{padding-bottom:44px;margin-top:44px}
+  .card .actions .btn{min-height:54px}
+}
+@media(max-width:520px){
+  .hero-card .small{font-size:.82rem}
+  .deal-chips a{padding:9px 13px}
+}
+
+
+/* dual shop panels — theme 1 beds / theme 2 mattresses, side by side */
+#dual{padding-top:36px}
+.dual-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.dual-panel{display:flex;text-decoration:none;border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(62,42,26,.18);min-height:230px}
+.dual-panel img{width:42%;object-fit:cover;flex:none}
+.dual-panel .dual-body{padding:26px 24px;display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+.dual-kicker{font-size:.74rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.dual-panel h2{font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.08}
+.dual-panel p{margin:0;font-size:.96rem;line-height:1.5}
+.dual-cta{margin-top:auto;display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 20px;font-weight:800;font-size:.95rem;min-height:48px}
+.dual-beds{background:linear-gradient(150deg,#4a3220,#2e2015);color:#faf0df;border:1px solid #75502f}
+.dual-beds h2{color:#fff7ea}
+.dual-beds .dual-kicker{color:#e0c9a3}
+.dual-beds p{color:#ecdcc0}
+.dual-beds .dual-cta{background:linear-gradient(145deg,#fff7ea,#e6cfa8);color:#33241a}
+.dual-mattresses{background:linear-gradient(150deg,#f2eadc,#e3d9ca);color:#2c2c30;border:1.5px solid #a89a86;box-shadow:0 18px 40px rgba(44,44,48,.18)}
+.dual-mattresses h2{color:#232327}
+.dual-mattresses .dual-kicker{color:#55555e}
+.dual-mattresses p{color:#4c4c51}
+.dual-mattresses .dual-cta{background:linear-gradient(145deg,#45454c,#232327);color:#f7f0e2}
+.dual-panel:hover .dual-cta{filter:brightness(1.06)}
+
+/* stronger category distinction on cards */
+.card[data-cat="beds"]{border-top:5px solid #8a5a33}
+.card[data-cat="mattresses"]{background:#ede5d8;border-color:#b3a48d;border-top:5px solid #333338;box-shadow:0 10px 28px rgba(44,44,48,.14)}
+.card[data-cat="wardrobes"]{border-top:5px solid #6e5138}
+.card[data-cat="sofas"]{border-top:5px solid #4c443c}
+#stock{background:linear-gradient(180deg,#efe7d8,#e7ddcb);border-top:3px solid #333338}
+.cat-tile.tile-mattresses{border:1.5px solid #a89a86}
+
+/* shop view follows the chosen category theme */
+#shop[data-theme="mattresses"] .sec-head h2{color:#232327}
+#shop[data-theme="mattresses"] .eyebrow{color:#55555e}
+#shop[data-theme="mattresses"] .eyebrow::before{background:#333338}
+#shop[data-theme="mattresses"] .sec-head{border-bottom-color:#cfc2ae}
+#shop[data-theme="mattresses"] .count{color:#55555e}
+#shop[data-theme="mattresses"] .exact-banner{background:#ece3d6;border-color:#a89a86;color:#232327}
+#shop[data-theme="mattresses"] .exact-banner button{background:#333338;color:#f7f0e2}
+
+@media(max-width:900px){
+  .dual-grid{grid-template-columns:1fr}
+  .dual-panel{min-height:0}
+  .dual-panel img{width:38%}
+  .hero-cta{display:grid;grid-template-columns:1fr 1fr}
+  .hero-cta .btn{padding:15px 10px;font-size:.97rem;text-align:center}
+}
+@media(max-width:520px){
+  .dual-panel{flex-direction:column}
+  .dual-panel img{width:100%;height:185px}
+  .dual-panel .dual-body{padding:20px}
+  .dual-cta{width:100%;justify-content:center}
+}
+
+/* ===== Best simple theme: warm cream · walnut buttons · charcoal text · soft beige cards ===== */
+:root{--cream:#faf3e7;--beige:#f3e8d5;--beige-2:#e9dbc2;--card:#f8efdd;--paper:#fffdf8;
+--walnut:#5c3a21;--walnut-d:#472b16;--charcoal:#2b2b2e;--muted2:#5d564c;--line2:#e2d2b6;--radius:18px}
+body{background:var(--cream);color:var(--charcoal);font-size:17px;line-height:1.55}
+h1,h2,h3{font-family:var(--sans);font-weight:800;color:var(--charcoal);letter-spacing:-.02em}
+a{color:var(--walnut)}
+:focus-visible{outline:3px solid var(--walnut);outline-offset:2px}
+.wrap{max-width:1180px}
+section{padding:64px 0 8px;scroll-margin-top:120px}
+.eyebrow{color:var(--walnut);font-size:.98rem;font-weight:700;letter-spacing:0;text-transform:none;margin-bottom:8px}
+.eyebrow::before{display:none}
+.sec-head{border-bottom:0;padding-bottom:0;margin-bottom:28px}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.5rem)}
+.sec-head p{color:var(--muted2);font-size:1.05rem;margin-top:10px}
+/* trust top bar + header */
+.announce{background:var(--walnut);color:#fff7ea;border-bottom:0;font-size:.95rem;font-weight:700;padding:11px 14px;letter-spacing:0}
+.announce b{color:#fff}
+header.site{background:rgba(255,250,240,.98);border-bottom:1px solid var(--line2);box-shadow:none}
+.logo .crown{background:var(--walnut);box-shadow:none;border-radius:12px}
+.logo .name{font-family:var(--serif);font-weight:400;color:var(--charcoal)}
+.logo .tag{color:var(--walnut);letter-spacing:.14em}
+.searchbox{background:var(--paper);border:1.5px solid var(--line2);box-shadow:none;min-height:54px}
+.searchbox:focus-within{border-color:var(--walnut);box-shadow:0 0 0 3px var(--beige)}
+.searchbox input{color:var(--charcoal);font-size:1rem}
+.searchbox button{background:var(--walnut);color:#fff7ea;padding:0 26px}
+.searchbox button:hover{background:var(--walnut-d)}
+nav.cats{border-top:1px solid var(--line2)}
+nav.cats a{color:var(--charcoal);font-size:.98rem;padding:12px 15px}
+nav.cats a:hover{background:var(--beige);color:var(--charcoal)}
+nav.cats a.hot{color:var(--walnut)}
+.menu-btn{background:var(--paper);border-color:var(--line2)}
+.menu-btn svg{stroke:var(--charcoal)}
+/* buttons: walnut first, charcoal/white second */
+.btn{border-radius:14px;min-height:54px;padding:14px 24px;font-size:1rem;box-shadow:none}
+.btn-primary,.hero .btn-primary{background:var(--walnut);color:#fff7ea}
+.btn-primary:hover,.hero .btn-primary:hover{background:var(--walnut-d);color:#fff}
+.btn-wa{background:var(--charcoal);color:#fff;box-shadow:none}
+.btn-wa:hover{background:#17171a;color:#fff}
+.btn-outline{background:var(--paper);color:var(--charcoal);border:1.5px solid var(--line2)}
+.btn-outline:hover{border-color:var(--walnut);color:var(--walnut)}
+/* light hero, lots of cream space */
+.hero{background:var(--cream);border-bottom:1px solid var(--line2);color:var(--charcoal)}
+.hero-in{padding-top:56px;padding-bottom:56px;gap:48px}
+.hero .eyebrow{color:var(--walnut)}
+.hero h1{color:var(--charcoal);font-size:clamp(2.5rem,5.2vw,3.8rem);line-height:1.08}
+.hero h1 em{background:none;-webkit-background-clip:initial;background-clip:initial;color:var(--walnut)}
+.hero p.lead{color:var(--muted2);font-size:1.18rem;margin:20px 0 28px}
+.hero-cta{gap:12px}
+.hero-cta .btn{padding:16px 26px;font-size:1.05rem}
+.hero-note{color:var(--muted2);font-size:.98rem;margin-top:22px}
+.hero-note b{color:var(--charcoal)}
+.hero-img::after{display:none}
+.hero-img>img{border:1px solid var(--line2);border-radius:20px;box-shadow:0 16px 38px rgba(71,43,22,.14);aspect-ratio:4/3.2}
+.hero-flag{background:var(--walnut);color:#fff7ea;letter-spacing:.02em;text-transform:none;font-size:.9rem;padding:9px 15px}
+.hero-card{background:var(--paper);color:var(--charcoal);border:1px solid var(--line2);border-radius:16px;box-shadow:0 12px 30px rgba(71,43,22,.14)}
+.hero-card .big{font-family:var(--sans);font-weight:800;color:var(--walnut);font-size:2.2rem}
+.hero-card .small{color:var(--muted2);font-size:.92rem}
+.hero-card .small b{color:var(--charcoal)}
+/* trust */
+.trustrow{margin-top:32px;background:var(--paper);border:1px solid var(--line2);border-radius:18px;box-shadow:none}
+.trustrow .t{padding:22px}
+.trustrow .t+.t{border-left-color:var(--line2)}
+.trustrow .ic{background:var(--beige)}
+.trustrow .ic svg{stroke:var(--walnut)}
+.trustrow b{color:var(--charcoal);font-size:1.02rem}
+.trustrow span{color:var(--muted2);font-size:.94rem}
+/* size finder */
+.sizes{gap:14px}
+.sizebtn{background:var(--card);border:1.5px solid var(--line2);border-radius:16px;box-shadow:none;padding:24px 10px 20px}
+.sizebtn:hover{border-color:var(--walnut);transform:none}
+.sizebtn .ft{font-family:var(--sans);font-weight:800;color:var(--charcoal);font-size:1.7rem}
+.sizebtn .nm{color:var(--muted2);font-size:.98rem}
+.sizebtn .from{color:var(--walnut);font-size:.9rem}
+.sizebtn.on{background:var(--walnut);border-color:var(--walnut);box-shadow:none;color:#fff7ea}
+.sizebtn.on .ft{color:#fff}.sizebtn.on .nm{color:#f3e8d5}.sizebtn.on .from{color:#fff7ea}
+/* categories: photo, then plain beige caption */
+.cat-tiles{gap:18px}
+.cat-tile{background:var(--card);border:1px solid var(--line2);border-radius:18px;box-shadow:none}
+.cat-tile img{aspect-ratio:4/3}
+.cat-tile:hover img{transform:none}
+.cat-tile .cap{position:static;background:var(--card);color:var(--charcoal);padding:18px}
+.cat-tile .cap b{font-family:var(--sans);font-weight:800;font-size:1.4rem;color:var(--charcoal)}
+.cat-tile .cap span{color:var(--muted2);font-size:.96rem}
+.cat-tile .cap span b{font-size:.96rem;color:var(--walnut)}
+.cat-tile.tile-mattresses{border-color:#c9bba4}
+.cat-tile.tile-mattresses .cap{background:#ede4d3}
+.cat-tile.tile-mattresses .cap span{color:#55555e}
+/* product cards: photo first, price second, size third, order fourth */
+.grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.card,.card[data-cat="beds"],.card[data-cat="wardrobes"],.card[data-cat="sofas"]{
+  background:var(--card);border:1px solid var(--line2);border-top:1px solid var(--line2);border-radius:18px;box-shadow:none;color:var(--charcoal)}
+.card:hover{transform:none;box-shadow:none;border-color:var(--walnut)}
+.card .ph{background:var(--beige)}
+.card .ph img{transition:none}
+.card:hover .ph img{transform:none}
+.card .tag,.card[data-cat="beds"] .tag,.card[data-cat="wardrobes"] .tag,.card[data-cat="sofas"] .tag{
+  background:var(--walnut);color:#fff7ea;letter-spacing:.02em;text-transform:none;font-size:.85rem;padding:7px 13px;box-shadow:none}
+.card .tag.alt,.card[data-cat="beds"] .tag.alt{background:var(--paper);color:var(--walnut);border:1px solid var(--line2)}
+.card .body{padding:20px;gap:13px}
+.card h3,.card[data-cat="beds"] h3{font-size:1.32rem;color:var(--charcoal)}
+.card .desc{color:var(--muted2);font-size:.98rem}
+.card label{font-size:.98rem;font-weight:700;letter-spacing:0;text-transform:none;color:var(--charcoal);margin-bottom:7px}
+.card select,.field select,.field input,.field textarea{background:var(--paper);border:1.5px solid var(--line2);color:var(--charcoal);
+  border-radius:12px;min-height:54px;font-size:1.05rem;padding:13px 14px}
+.card select:focus,.field select:focus,.field input:focus{border-color:var(--walnut);box-shadow:0 0 0 3px var(--beige)}
+.price{margin-top:0;padding-top:0;border-top:0}
+.card[data-cat="beds"] .price,.card[data-cat="mattresses"] .price{border-top:0}
+.price .now,.card[data-cat="beds"] .price .now{font-family:var(--sans);font-weight:800;font-size:2.45rem;color:var(--charcoal)}
+.price .sub{color:var(--muted2);font-size:.94rem;margin-top:7px}
+.price .exact{background:var(--beige-2);border:0;color:var(--walnut-d);font-size:.82rem;letter-spacing:0;padding:5px 11px}
+.ptable{font-size:1rem}
+.ptable th{color:var(--muted2);font-size:.88rem;letter-spacing:0;text-transform:none;border-bottom:1.5px solid var(--line2);padding:8px 6px}
+.ptable td{border-bottom:1px solid var(--line2);padding:6px}
+.ptable .sz{color:var(--charcoal)}
+.ptable button,.card[data-cat="beds"] .ptable button{background:var(--paper);border:1.5px solid var(--line2);color:var(--charcoal);
+  border-radius:10px;min-height:50px;padding:10px 13px;font-size:1.02rem}
+.ptable button:hover{border-color:var(--walnut)}
+.ptable button.on,.card[data-cat="beds"] .ptable button.on{background:var(--walnut);color:#fff7ea;border-color:var(--walnut);box-shadow:none}
+.ptable tr.on td,.card[data-cat="beds"] .ptable tr.on td{background:var(--beige)}
+.bedmeta{color:var(--muted2);font-size:.92rem}
+.bedmeta b{color:var(--charcoal)}
+.deliv{color:var(--muted2);font-size:.94rem}
+.deliv svg{stroke:var(--walnut)}
+.card .actions{gap:10px;margin-top:auto}
+.card .actions .btn{min-height:56px;font-size:1.02rem}
+/* mattresses: soft beige + charcoal */
+.card[data-cat="mattresses"]{background:#ede4d3;border:1px solid #c9bba4;border-top:1px solid #c9bba4;color:var(--charcoal);box-shadow:none}
+.card[data-cat="mattresses"]:hover{border-color:var(--charcoal);box-shadow:none}
+.card[data-cat="mattresses"] .ph{background:#e3d9ca}
+.card[data-cat="mattresses"] .tag,.card[data-cat="mattresses"] .tag.alt{background:var(--charcoal);color:#f6f0e6}
+.card[data-cat="mattresses"] h3{color:var(--charcoal)}
+.card[data-cat="mattresses"] .price .now{color:var(--charcoal)}
+.card[data-cat="mattresses"] .price .exact{background:#ddd0ba;color:var(--charcoal)}
+.card[data-cat="mattresses"] .btn-primary{background:var(--charcoal);color:#fff}
+.card[data-cat="mattresses"] .btn-primary:hover{background:#17171a;color:#fff}
+.card[data-cat="mattresses"] .btn-wa{background:var(--paper);color:var(--charcoal);border:1.5px solid #a89a86}
+.card[data-cat="mattresses"] .btn-wa:hover{background:#fff;color:var(--charcoal)}
+.card[data-cat="mattresses"] select{border-color:#c9bba4;background:var(--paper)}
+.card[data-cat="mattresses"] select:focus{border-color:var(--charcoal);box-shadow:0 0 0 3px #ddd0ba}
+#shop[data-theme="mattresses"] .eyebrow{color:#55555e}
+#shop[data-theme="mattresses"] .exact-banner{background:#ede4d3;border-color:#c9bba4;color:var(--charcoal)}
+#shop[data-theme="mattresses"] .exact-banner button{background:var(--charcoal);color:#fff}
+/* filters */
+.filters .tab{background:var(--paper);border:1.5px solid var(--line2);color:var(--charcoal);min-height:50px;padding:11px 19px;font-size:.98rem;box-shadow:none}
+.filters .tab:hover{border-color:var(--walnut)}
+.filters .tab.on{background:var(--walnut);border-color:var(--walnut);color:#fff7ea}
+#catTabs .tab[data-cat="mattresses"].on{background:var(--charcoal);border-color:var(--charcoal);color:#fff}
+.filters select{background:var(--paper);border:1.5px solid var(--line2);color:var(--charcoal);min-height:50px;border-radius:12px}
+.count{color:var(--muted2);font-size:.98rem}
+.exact-banner{background:var(--beige);border:1.5px solid var(--line2);color:var(--charcoal);border-radius:14px}
+.exact-banner button{background:var(--walnut);color:#fff7ea;min-height:48px}
+.extras span{background:var(--beige);border:1px solid var(--line2);color:var(--charcoal);font-size:.94rem;padding:10px 15px}
+.empty{border-color:var(--line2);color:var(--muted2)}
+/* gallery, stock, colours */
+.gallery img,.stock img{border:1px solid var(--line2);border-radius:14px;box-shadow:none;transition:none}
+.gallery figure:hover img,.stock img:hover{transform:none}
+.gallery figcaption{color:var(--muted2);font-size:.92rem}
+#stock{background:#ede4d3;border-top:1px solid #c9bba4;border-bottom:1px solid #c9bba4;padding-bottom:56px;margin-top:56px}
+#stock h2{color:var(--charcoal)}
+#stock .eyebrow{color:#55555e}
+#stock .sec-head p{color:#55555e}
+#stock .stock img{border-color:#c9bba4;box-shadow:none}
+.fabrics button{background:var(--paper);border:1.5px solid var(--line2);color:var(--charcoal);min-height:50px}
+.fabrics button.on{background:var(--walnut);border-color:var(--walnut);color:#fff7ea}
+.swatch{background:var(--paper);border:1.5px solid var(--line2)}
+.swatch:hover{border-color:var(--walnut)}
+.swatch.on{border-color:var(--walnut);box-shadow:0 0 0 2px var(--beige-2)}
+.swatch .nm{color:var(--charcoal);font-size:.92rem}
+.chosen{background:var(--beige);border:1px solid var(--line2);color:var(--charcoal)}
+/* delivery, faq */
+.panel{background:var(--card);border:1px solid var(--line2);border-radius:18px;box-shadow:none;padding:28px}
+.panel h3{font-size:1.45rem}
+.panel p{color:var(--muted2)}
+.panel p b{color:var(--charcoal)}
+.areas span{background:var(--paper);border:1px solid var(--line2);color:var(--charcoal)}
+.postcode input{background:var(--paper);border:1.5px solid var(--line2);color:var(--charcoal);min-height:54px}
+.msg{color:var(--charcoal)}
+.steps li{color:var(--muted2);border-bottom-color:var(--line2)}
+.steps li::before{background:var(--walnut);color:#fff7ea}
+.steps b{color:var(--charcoal)}
+details.faq{background:var(--paper);border:1px solid var(--line2);border-radius:14px;padding:19px 21px}
+details.faq summary{color:var(--charcoal);font-size:1.08rem}
+details.faq p{color:var(--muted2);font-size:1rem}
+/* order: beige card, charcoal text, walnut send button */
+.orderwrap{background:var(--beige);border:1px solid var(--line2);border-radius:20px;box-shadow:none;color:var(--charcoal);padding:38px}
+.orderwrap h2{color:var(--charcoal)}
+.orderwrap .sub{color:var(--muted2);font-size:1.05rem}
+.orderwrap .eyebrow{color:var(--walnut)}
+.orderwrap .field label{color:var(--charcoal);font-size:.98rem}
+.orderwrap .field select,.orderwrap .field input{background:var(--paper);border-color:var(--line2);color:var(--charcoal)}
+.totalbar{background:var(--paper);border:1px solid var(--line2);color:var(--charcoal)}
+.totalbar .amt{font-family:var(--sans);font-weight:800;color:var(--walnut);font-size:2.2rem}
+.order-actions .btn-wa{background:var(--walnut);color:#fff7ea}
+.order-actions .btn-wa:hover{background:var(--walnut-d);color:#fff}
+.order-actions .btn-outline{color:var(--charcoal)}
+/* footer: soft beige, charcoal text */
+footer{background:#efe3ce;border-top:1px solid var(--line2);color:var(--muted2);margin-top:72px}
+footer h3{color:var(--charcoal);font-size:1.3rem}
+footer a{color:var(--walnut);font-weight:700}
+footer li a{color:var(--charcoal);font-weight:600}
+footer li a:hover{color:var(--walnut)}
+.foot-base{border-top:1px solid var(--line2)}
+/* sticky order / whatsapp */
+.wa-float{background:var(--charcoal);color:#fff;box-shadow:0 10px 26px rgba(43,43,46,.25)}
+.stickybar{background:rgba(255,250,240,.98);border-top:1px solid var(--line2);gap:10px}
+.stickybar .btn{min-height:58px;font-size:1.05rem}
+.stickybar .btn-primary{background:var(--walnut);color:#fff7ea}
+.stickybar .btn-wa{background:var(--paper);color:var(--charcoal);border:1.5px solid var(--charcoal)}
+.toast{background:var(--charcoal);color:#fff;box-shadow:none}
+@media(max-width:900px){
+  section{padding:48px 0 4px;scroll-margin-top:150px}
+  .hero-in{padding-top:34px;padding-bottom:40px;gap:30px}
+  .hero h1{font-size:2.45rem}
+  .hero-cta{display:grid;grid-template-columns:1fr;gap:10px}
+  .hero-cta .btn{width:100%;padding:16px 14px;font-size:1.05rem}
+  .trustrow{margin-top:24px}
+  .grid{grid-template-columns:1fr}
+  .card .actions .btn{min-height:58px}
+  .ptable button{min-height:52px}
+  .orderwrap{padding:26px 20px}
+}
+@media(max-width:520px){
+  .hero h1{font-size:2.25rem}
+  .cat-tile .cap{padding:14px}
+  .cat-tile .cap b{font-size:1.18rem}
+  .cat-tile .cap span{font-size:.88rem}
+  .price .now{font-size:2.3rem}
+  .announce{font-size:.88rem}
+}
+/* Category cards fix: solid cream caption below the photo, no gradient overlay.
+   The caption is a <span> in the markup, so it must be a block/flex box or its
+   background fragments around the text; the tile-specific gradient rules above
+   also outrank the plain .cat-tile .cap rule, hence the explicit selectors. */
+.cat-tiles{align-items:stretch}
+.cat-tile{display:flex;flex-direction:column;background:#f8efdd}
+.cat-tile img{flex:none;width:100%;aspect-ratio:4/3;object-fit:cover}
+.cat-tile .cap,
+.cat-tile.tile-beds .cap,
+.cat-tile.tile-mattresses .cap,
+.cat-tile.tile-wardrobes .cap,
+.cat-tile.tile-sofas .cap{
+  position:static;display:flex;flex-direction:column;gap:7px;flex:1;
+  background:#f8efdd;background-image:none;color:#2b2b2e;
+  padding:18px;min-height:126px}
+.cat-tile.tile-mattresses .cap{background:#ede4d3}
+.cat-tile .cap>b{font-family:var(--sans);font-weight:800;font-size:1.4rem;line-height:1.15;color:#2b2b2e}
+.cat-tile .cap span,
+.cat-tile.tile-mattresses .cap span{display:block;color:#4a4238;font-size:.98rem;line-height:1.5}
+.cat-tile .cap span b{font-family:var(--sans);font-size:1rem;font-weight:800;color:#5c3a21;white-space:nowrap}
+@media(max-width:520px){
+  .cat-tiles{gap:12px}
+  .cat-tile .cap,
+  .cat-tile.tile-beds .cap,
+  .cat-tile.tile-mattresses .cap,
+  .cat-tile.tile-wardrobes .cap,
+  .cat-tile.tile-sofas .cap{padding:16px 14px 18px;min-height:142px;gap:8px}
+  .cat-tile .cap>b{font-size:1.28rem}
+  .cat-tile .cap span,
+  .cat-tile.tile-mattresses .cap span{font-size:.94rem;line-height:1.5}
+  .cat-tile .cap span b{font-size:.98rem}
+}
 </style>
 </head>
 <body>
@@ -389,7 +961,7 @@ footer h3{color:#ffffff}
 <header class="site">
   <div class="wrap header-in">
     <a class="logo" href="#top" aria-label="Royal Cart home">
-      <span class="crown" aria-hidden="true"><svg width="27" height="27" viewBox="0 0 24 24" fill="none"><path d="M3 18h18M4 16l-1-8 5 4 4-7 4 7 5-4-1 8H4z" stroke="#D3DAE3" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+      <span class="crown" aria-hidden="true"><svg width="27" height="27" viewBox="0 0 24 24" fill="none"><path d="M3 18h18M4 16l-1-8 5 4 4-7 4 7 5-4-1 8H4z" stroke="#E8CFAE" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
       <span><span class="name">Royal Cart</span><span class="tag">UK Furniture Store</span></span>
     </a>
     <form class="searchbox" id="searchForm" role="search">
@@ -426,17 +998,11 @@ footer h3{color:#ffffff}
     <div class="wrap hero-in">
       <div>
         <div class="eyebrow">Beds · Mattresses · Wardrobes · Sofas</div>
-        <h1>Beautiful furniture, <em>honest prices,</em> delivered free to your home.</h1>
-        <p class="lead">Choose your exact size and colour. We deliver free across the UK — you check your furniture first, then pay cash on delivery. No online payment needed.</p>
-        <div class="deal-chips">
-          <a href="#deals">Single bed + mattress <b>£145</b></a>
-          <a href="#deals">Double bed + mattress <b>£175</b></a>
-          <a href="#deals">King Gio Panel bed + mattress <b>£230</b></a>
-          <a href="#deals">Double ottoman + mattress <b>£350</b></a>
-        </div>
+        <h1>Beds from <em>£110.</em><br>Mattresses from <em>£60.</em></h1>
+        <p class="lead">Pick your exact size and colour. Free UK home delivery, cash on delivery — check your furniture before you pay.</p>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="#deals">Shop the deals</a>
-          <a class="btn btn-wa" href="https://wa.me/447310300599?text=Hello%20Royal%20Cart%2C%20please%20send%20me%20today%27s%20bed%20deals." target="_blank" rel="noopener">Order on WhatsApp</a>
+          <a class="btn btn-primary" href="#shop" data-catlink="beds">Shop beds — from £110</a>
+          <a class="btn btn-wa" href="#shop" data-catlink="mattresses">Shop mattresses — from £60</a>
         </div>
         <p class="hero-note">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>
@@ -445,7 +1011,7 @@ footer h3{color:#ffffff}
       </div>
       <div class="hero-img">
         <img src="RCIMG0" alt="Grey divan double bed with mattress and storage drawers" fetchpriority="high">
-        <span class="hero-flag">Double divan deal</span>
+        <span class="hero-flag">Double bed + mattress</span>
         <div class="hero-card">
           <span class="big">£175</span>
           <span class="small"><b>Double divan bed + mattress</b><br>Free delivery · Cash on delivery</span>
@@ -463,27 +1029,34 @@ footer h3{color:#ffffff}
     </div>
   </div>
 
+
+
+<section id="sizes"><div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow">No wrong sizes</div><h2>Shop by exact size</h2><p>Tap a size and you will see only that size, with that size’s exact price. No wrong sizes, no “from” prices.</p></div></div>
+    <div class="sizes" id="sizeButtons"></div>
+  </div></section>
+
   <section id="categories"><div class="wrap">
     <div class="sec-head">
       <div><div class="eyebrow">Shop by room</div><h2>Start with a category</h2>
       <p>Beds, mattresses, wardrobes and sofas — every size with its own exact price, free delivery included.</p></div>
     </div>
     <div class="cat-tiles">
-      <a class="cat-tile" href="#shop" data-catlink="beds">
+      <a class="cat-tile tile-beds" href="#shop" data-catlink="beds">
         <img src="RCIMG1" alt="Pink panel bed" loading="lazy">
         <span class="cap"><b>Beds</b><span>Divan, panel, ottoman, sleigh, wingback &amp; ambassador · from <b>£110</b></span></span>
       </a>
-      <a class="cat-tile" href="#shop" data-catlink="mattresses">
+      <a class="cat-tile tile-mattresses" href="#shop" data-catlink="mattresses">
         <img src="RCIMG2" alt="Brand new wrapped mattress" loading="lazy">
         <span class="cap"><b>Mattresses</b><span>Memory foam &amp; pocket sprung · from <b>£60</b></span></span>
       </a>
-      <a class="cat-tile" href="#shop" data-catlink="wardrobes">
+      <a class="cat-tile tile-wardrobes" href="#shop" data-catlink="wardrobes">
         <img src="RCIMG3" alt="Wardrobe with mirrors and drawers" loading="lazy">
         <span class="cap"><b>Wardrobes</b><span>2 to 8 doors, mirrors &amp; drawers · from <b>£100</b></span></span>
       </a>
-      <a class="cat-tile" href="#shop" data-catlink="sofas">
+      <a class="cat-tile tile-sofas" href="#shop" data-catlink="sofas">
         <img src="RCIMG4" alt="Family fabric sofa" loading="lazy">
-        <span class="cap"><b>Sofas</b><span>Fabric, corner &amp; velvet · <b>ask price</b></span></span>
+        <span class="cap"><b>Sofas</b><span>Fabric, corner &amp; velvet · <b>Ask us</b></span></span>
       </a>
     </div>
   </div></section>
@@ -496,10 +1069,6 @@ footer h3{color:#ffffff}
     <div class="grid" id="dealGrid"></div>
   </div></section>
 
-  <section id="sizes"><div class="wrap">
-    <div class="sec-head"><div><div class="eyebrow">No wrong sizes</div><h2>Shop by exact size</h2><p>Tap a size and you will see only that size, with that size’s exact price. No wrong sizes, no “from” prices.</p></div></div>
-    <div class="sizes" id="sizeButtons"></div>
-  </div></section>
 
   <section id="shop"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">The full collection</div><h2>Shop Royal Cart</h2><p>Every bed type has its own separate listing. Every size shows two exact prices — Bed Only and With Mattress. Tap a price to choose it, pick your colour, then order on WhatsApp.</p></div></div>
@@ -613,7 +1182,7 @@ footer h3{color:#ffffff}
     <div class="orderwrap">
       <div class="eyebrow">Nothing to pay now</div>
       <h2>Order now — pay on delivery</h2>
-      <p class="sub">Fill this form and tap the silver button. WhatsApp opens with your complete order ready to send to Royal Cart (+44 7310 300599).</p>
+      <p class="sub">Fill this form and tap the brown button. WhatsApp opens with your complete order ready to send to Royal Cart (+44 7310 300599).</p>
       <form class="order" id="orderForm" novalidate>
         <div class="field"><label for="fName">Your name *</label><input id="fName" autocomplete="name" placeholder="Full name"></div>
         <div class="field"><label for="fPhone">Phone / WhatsApp number *</label><input id="fPhone" type="tel" autocomplete="tel" placeholder="07xxx xxxxxx"></div>
@@ -673,7 +1242,7 @@ footer h3{color:#ffffff}
           <span>Price to pay on delivery<br><span style="opacity:.75;font-size:.86rem">Free delivery included. Check before you pay.</span></span>
           <span class="amt" id="orderTotal">Ask us</span>
         </div>
-        <p class="msg" id="orderMsg" style="grid-column:1/-1;color:#e8edf3;margin:0" aria-live="polite"></p>
+        <p class="msg" id="orderMsg" style="grid-column:1/-1;color:#8a2f1b;margin:0" aria-live="polite"></p>
         <div class="order-actions">
           <button class="btn btn-wa" type="submit" style="font-size:1.05rem;padding:16px 28px">Send order on WhatsApp</button>
           <button class="btn btn-outline" type="button" id="copyOrder" style="color:var(--order-ink)">Copy order text</button>
@@ -702,7 +1271,7 @@ footer h3{color:#ffffff}
       <li><a href="#delivery">Delivery &amp; payment</a></li>
       <li><a href="#faq">FAQ</a></li>
       <li><a href="#order">Order form</a></li>
-      <li><a href="https://royalcart.co.uk" target="_blank" rel="noopener">Heavy duty shelving</a></li>
+      <li><a href="https://wa.me/447310300599?text=Hello%20Royal%20Cart%2C%20I%20want%20heavy%20duty%20shelving.%20Please%20send%20me%20sizes%20and%20prices." target="_blank" rel="noopener">Heavy duty shelving — ask on WhatsApp</a></li>
     </ul></div>
     <div><h3>Our promise</h3><ul>
       <li>Free UK home delivery</li><li>Cash on delivery</li><li>Check before you pay</li>
@@ -739,7 +1308,7 @@ var SOFA_COLOURS = ["Grey","Charcoal","Cream","Brown","Blue","Beige"];
 
 /* Separate listing for every bed type. Prices: latest Dura Beds 2027 + Night Sleep lists.
    Per size [Bed Only, With Mattress]: Single 3ft, Small Double 4ft, Double 4ft6, King 5ft, Super King 6ft.
-   Divan Super King 6ft: owner chose Dura price £170 bed only / £230 with mattress (25 Dec 2026). */
+   Divan Super King 6ft: Dura price £170 bed only / £230 with mattress. */
 var P_FLAT = [[150,180],[170,210],[170,210],[180,230],[240,310]];   /* Florida / Gio Panel / Cube / Plain */
 var P_PANEL = [[160,190],[180,220],[180,220],[190,240],[250,320]];  /* Panel Wingline / Panel Bumper Line / Hilton */
 var P_LUX = [[170,210],[210,250],[210,250],[230,280],[260,330]];    /* Sleigh / Arizona Castle / Oxford Wingback */
@@ -804,7 +1373,7 @@ var PRODUCTS = [];
 BEDS.forEach(function(b,i){PRODUCTS.push({id:"bed"+i,cat:"beds",name:b[0],img:b[1],desc:b[2],bedPrices:b[3],best:b[4],tag:b[5],storage:b[6],assembly:b[7],colours:BED_COLOURS});});
 MATTS.forEach(function(m,i){PRODUCTS.push({id:"matt"+i,cat:"mattresses",name:m[0],img:m[1],desc:m[2],prices:m[3],best:m[4],tag:"Mattress only",colours:[]});});
 WARDS.forEach(function(w,i){PRODUCTS.push({id:"ward"+i,cat:"wardrobes",name:w[0],img:w[1],desc:w[2],variants:w[3],best:w[4],tag:"Wardrobe",colours:WARD_COLOURS});});
-SOFAS.forEach(function(s,i){PRODUCTS.push({id:"sofa"+i,cat:"sofas",name:s[0],img:s[1],desc:s[2],variants:s[3],best:s[4],tag:"Ask price",colours:SOFA_COLOURS});});
+SOFAS.forEach(function(s,i){PRODUCTS.push({id:"sofa"+i,cat:"sofas",name:s[0],img:s[1],desc:s[2],variants:s[3],best:s[4],tag:"Ask us",colours:SOFA_COLOURS});});
 
 var DEALS = [
  {title:"Single Deal",name:"Divan Bed — Single 3ft, with mattress",price:145,img:"RCIMG33",note:"Bed + mattress set • Free delivery",order:"Divan Bed — 3ft Single — With mattress",colour:"White"},
@@ -830,7 +1399,7 @@ function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").repl
 function toast(msg){var t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");setTimeout(function(){t.classList.remove("show");},2600);}
 
 document.getElementById("dealGrid").innerHTML = DEALS.map(function(d,i){
-  return '<article class="card"><div class="ph"><img src="'+d.img+'" alt="'+esc(d.name)+'" loading="lazy" data-zoom><span class="tag">'+d.title+'</span></div>'
+  return '<article class="card" data-cat="beds"><div class="ph"><img src="'+d.img+'" alt="'+esc(d.name)+'" loading="lazy" data-zoom><span class="tag">'+d.title+'</span></div>'
   +'<div class="body"><h3>'+esc(d.name)+'</h3><p class="desc">'+esc(d.note)+'</p>'
   +'<div class="price"><div class="row"><span class="now">'+money(d.price)+'</span><span class="exact">Deal price</span></div><div class="sub">Cash on delivery — check before you pay</div></div>'
   +'<div class="deliv"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>Free home delivery included</div>'
@@ -916,14 +1485,14 @@ function cardHTML(p){
     bedMetaHTML = '<p class="bedmeta"><b>'+esc(p.storage)+'</b><br>Headboard: 54″ +£40 · 60″ +£60 · 66″ +£70 · 70″ +£100 (custom sizes need a deposit)<br>'
       + 'Assembly +£'+p.assembly+' · Stairs £10 per floor</p>';
   }
-  return '<article class="card" data-card="'+p.id+'">'
+  return '<article class="card" data-cat="'+p.cat+'" data-card="'+p.id+'">'
     +'<div class="ph"><img src="'+p.img+'" alt="'+esc(p.name)+'" loading="lazy" data-zoom><span class="tag'+(p.best?"":" alt")+'">'+esc(p.tag)+'</span></div>'
-    +'<div class="body"><h3>'+esc(p.name)+'</h3><p class="desc">'+esc(p.desc)+'</p>'
-    +(p.cat==="beds" ? bedTableHTML :
-      '<div><label for="size-'+p.id+'">'+(p.cat==="mattresses"?"Exact size":"Model")+'</label>'
-      +'<select id="size-'+p.id+'" data-size-select="'+p.id+'"'+(state.size!=null&&p.cat==="mattresses"?" disabled":"")+'>'+sizeOpts+'</select></div>')
-    +toggleHTML+colourHTML+bedMetaHTML
+    +'<div class="body"><h3>'+esc(p.name)+'</h3>'
     +'<div class="price"><div class="row"><span class="now" data-price></span><span class="exact" data-exact style="display:none">Exact size price</span></div><div class="sub" data-price-sub></div></div>'
+    +(p.cat==="beds" ? bedTableHTML :
+      '<div><label for="size-'+p.id+'">'+(p.cat==="mattresses"?"Choose your size":"Choose model")+'</label>'
+      +'<select id="size-'+p.id+'" data-size-select="'+p.id+'"'+(state.size!=null&&p.cat==="mattresses"?" disabled":"")+'>'+sizeOpts+'</select></div>')
+    +toggleHTML+colourHTML+'<p class="desc">'+esc(p.desc)+'</p>'+bedMetaHTML
     +'<div class="deliv"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>Free home delivery \u00b7 Cash on delivery — check before you pay</div>'
     +'<div class="actions"><button class="btn btn-primary" type="button" data-order="'+p.id+'">Order</button>'
     +'<button class="btn btn-wa" type="button" data-wa="'+p.id+'">WhatsApp</button></div>'
@@ -1012,6 +1581,7 @@ function render(){
   sizeBtns.querySelectorAll(".sizebtn").forEach(function(b){
     b.classList.toggle("on",state.size!=null&&parseInt(b.getAttribute("data-size"),10)===state.size);
   });
+  document.getElementById("shop").setAttribute("data-theme",state.cat);
   document.querySelectorAll("#catTabs .tab").forEach(function(t){
     t.classList.toggle("on",t.getAttribute("data-cat")===state.cat);
   });
@@ -1256,6 +1826,12 @@ mainNav.addEventListener("click",function(e){
   if(e.target.closest("a")){mainNav.classList.remove("open");menuBtn.setAttribute("aria-expanded","false");}
 });
 
+/* --- sticky order bar: show only after hero buttons scroll clear --- */
+var stickyBar=document.querySelector(".stickybar");
+function paintSticky(){stickyBar.classList.toggle("show",window.scrollY>140);}
+window.addEventListener("scroll",paintSticky,{passive:true});
+paintSticky();
+
 paintChosen();
 paintTotal();
 render();
@@ -1271,10 +1847,13 @@ render();
 <script src="assets/img8.js"></script>
 <script src="assets/img9.js"></script>
 <script src="assets/img10.js"></script>
+<script src="assets/img11.js"></script>
+<script src="assets/img12.js"></script>
 <script>
 (function(){function fix(){document.querySelectorAll('img').forEach(function(e){var m=(e.getAttribute('src')||'').match(/^RCIMG(\d+)$/);if(m&&window.RCIMG&&RCIMG[m[1]])e.src=RCIMG[m[1]];});
-document.querySelectorAll('[style]').forEach(function(e){var v=e.getAttribute('style');var m=v&&v.match(/RCIMG(\d+)/);if(m&&window.RCIMG&&RCIMG[m[1]])e.setAttribute('style',v.replace('RCIMG'+m[1],RCIMG[m[1]]));});}
-fix();document.addEventListener('DOMContentLoaded',fix);setInterval(fix,500);setTimeout(function(){},10000);
+document.querySelectorAll('[style]').forEach(function(e){var v=e.getAttribute('style');var m=v&&v.match(/RCIMG(\d+)/);if(m&&window.RCIMG&&RCIMG[m[1]])e.setAttribute('style',v.replace('RCIMG'+m[1],RCIMG[m[1]]));});
+document.querySelectorAll('link[href^="RCIMG"],meta[content^="RCIMG"]').forEach(function(e){var a=e.hasAttribute('href')?'href':'content';var m=(e.getAttribute(a)||'').match(/^RCIMG(\d+)$/);if(m&&window.RCIMG&&RCIMG[m[1]])e.setAttribute(a,RCIMG[m[1]]);});}
+fix();document.addEventListener('DOMContentLoaded',fix);setInterval(fix,500);
 new MutationObserver(fix).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['src','style']});})();
 </script>
 </body>
